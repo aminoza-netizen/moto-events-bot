@@ -1,272 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:00:01.142Z",
+  "generated_at": "2026-12-07T06:02:10.104Z",
   "events": [
-    {
-      "id": "74154592fe",
-      "title": "Gran Premio Motul de la Comunitat Valenciana — MotoGP",
-      "date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "city": "Cheste",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Circuit Ricardo Tormo",
-      "url": "https://www.circuitricardotormo.com/en/motul-comunitat-valenciana-grand-prix-2026/",
-      "image_url": null,
-      "short_ru": "Финал чемпионата мира MotoGP — последний Гран-при сезона. Перенесён на неделю позже.",
-      "full_ru": "🏁 <b>MotoGP: финал сезона в Валенсии</b>\n\nGran Premio Motul de la Comunitat Valenciana — последний этап чемпионата мира MotoGP, Moto2 и Moto3. Здесь часто решается, кто станет чемпионом.\n\n⚠️ Гонку перенесли на неделю позже — теперь <b>27–29 ноября</b> (раньше стояло 20–22).\n\nБилеты — на официальном сайте трассы, один билет действует на все три дня. Парковку и жильё рядом с Честе лучше бронировать заранее.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Cheste (Валенсия)"
-    },
-    {
-      "id": "17f3998a3b",
-      "title": "III Concentración motera Grupo Rutero Abrazamillas",
-      "date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "city": "Cinco Casas",
-      "region": "Ciudad Real",
-      "zone": "Кастилия-Ла-Манча",
-      "venue": "",
-      "url": "http://www.motoclubmotrix.org/foro/viewtopic.php?t=0&p=49465#p49465",
-      "image_url": null,
-      "short_ru": "",
-      "full_ru": "🏍 <b>III Concentración motera Grupo Rutero Abrazamillas</b>\n\n\n\n📍 <b>Локация:</b> Ciudad Real --- (Cinco Casas)"
-    },
-    {
-      "id": "50728394da",
-      "title": "Salón 2 Ruedas — Salón de la Moto de València 2026",
-      "date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "city": "Valencia",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Feria Valencia, pabellón 7",
-      "url": "https://dosruedas.feriavalencia.com/",
-      "image_url": null,
-      "short_ru": "Мотосалон Валенсии: 60+ мотобрендов, тест-трек, стант и трial-шоу, сбор Harley-Davidson в субботу.",
-      "full_ru": "🏍 <b>Salón 2 Ruedas — мотосалон Валенсии</b>\n\nГлавная мотовыставка региона: больше 60 мотобрендов (Harley-Davidson, Ducati, Honda, Yamaha, KTM и др.), новинки и спецпредложения с продажей прямо на стенде.\n\nЧто посмотреть: тест-трасса для электромотоциклов, симуляторы MotoGP, стант- и трial-шоу, Moto Bar Garage. В субботу — сбор Harley-Davidson.\n\n🕐 Пт и Сб 11:00–20:00, Вс 11:00–15:00\n🎟 8 € онлайн / 10 € на кассе; до 14 лет бесплатно. С билетом на MotoGP — скидка.\n\nСовпадает с уикендом MotoGP в Честе — можно совместить.\n\n📍 <b>Локация:</b> Feria Valencia, павильон 7 (Валенсия)"
-    },
-    {
-      "id": "e9bdec98ba",
-      "title": "Tandas libres --- Bike Promotion Europe",
-      "date": "2026-11-28",
-      "end_date": "2026-11-30",
-      "city": "Circuito de Andalucía, Табернас",
-      "region": "Альмерия",
-      "zone": "Андалусия",
-      "venue": "",
-      "url": "",
-      "image_url": null,
-      "short_ru": "28.11.2026--30.11.2026 в локации Circuito de Andalucía, Табернас (Альмерия) запланировано \"Tandas libres --- Bike Promotion Europe\". Событие связано с активным участием на мотоциклах и включено в доку",
-      "full_ru": "🏍 <b>Tandas libres --- Bike Promotion Europe</b>\n\n28.11.2026--30.11.2026 в локации Circuito de Andalucía, Табернас (Альмерия) запланировано \"Tandas libres --- Bike Promotion Europe\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная новость для Telegram.\n\n📍 <b>Локация:</b> Circuito de Andalucía, Табернас (Альмерия)"
-    },
-    {
-      "id": "8e12e3aad6",
-      "title": "Concentración Motera Cierre de Temporada",
-      "date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "city": "Valencia",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "",
-      "url": "https://www.eventomotor.com/concentraciones-moteras-2026",
-      "image_url": null,
-      "short_ru": "Слёт «Закрытие сезона» в Валенсии",
-      "full_ru": "🏍 <b>Закрытие сезона в Валенсии</b>\n\n28–29 ноября в самой Валенсии пройдёт мотослёт «Cierre de Temporada» — традиционная встреча байкеров перед зимой.\n\nОжидаются палатки/стоянка техники, общение, музыка и прощание с сезоном до весны. Хороший повод собраться с друзьями и обменяться впечатлениями от года на двух колёсах.\n\n📍 <b>Локация:</b> Валенсия"
-    },
-    {
-      "id": "545b5f6d9d",
-      "title": "VIII Motoalmuerzo Dorsal Zero Ciudad de Torrevieja 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Torrevieja",
-      "region": "Alicante",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Recinto de Ferias y Eventos (junto a Aquopolis), Torrevieja",
-      "url": "https://www.concentracionesdemotos.com/alicante/",
-      "image_url": null,
-      "short_ru": "Крупнейший мото-завтрак провинции Аликанте — Торревьеха",
-      "full_ru": "🍳 <b>Мото-завтрак в Торревьехе</b>\n\n29 ноября — VIII Motoalmuerzo Dorsal Zero, один из самых массовых мото-завтраков провинции Аликанте. Площадка у Aquopolis, с утра до вечера: завтрак, выставка мотоциклов, розыгрыши, живая музыка.\n\nСобирает несколько сотен байкеров со всей Коста-Бланки — если живёшь на юге провинции, это событие года.\n\n📍 <b>Локация:</b> Recinto de Ferias y Eventos (рядом с Aquopolis), Torrevieja"
-    },
-    {
-      "id": "4519727dd7",
-      "title": "Tandas libres --- Racing100",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Circuit Ricardo Tormo, Честе",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "",
-      "url": "",
-      "image_url": null,
-      "short_ru": "29.11.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- Racing100\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная",
-      "full_ru": "🏍 <b>Tandas libres --- Racing100</b>\n\n29.11.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- Racing100\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная новость для Telegram.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
-    },
-    {
-      "id": "2e1daf5bf0",
-      "title": "Enduro Castilla-La Mancha Miajadas 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Miajadas",
-      "region": "Cáceres",
-      "zone": "Эстремадура",
-      "venue": "",
-      "url": "https://fcmm.net/wp-content/uploads/2026/02/2026-CALENDARIO-ENDURO_ver-31enero-1.pdf",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Кастилии-Ла-Манчи по эндуро.",
-      "full_ru": "🏍 <b>Эндуро — Miajadas</b>\n\nЭтап чемпионата Кастилии-Ла-Манчи по эндуро. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Miajadas (Cáceres)"
-    },
-    {
-      "id": "cf1ecd0ce6",
-      "title": "Motocross Catalunya Can Taule 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Sant Mateu de Bages",
-      "region": "Barcelona",
-      "zone": "Каталония",
-      "venue": "Can Taule",
-      "url": "https://fcm.cat/fcm/calendari-esportiu-2026/",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Каталонии по мотокроссу.",
-      "full_ru": "🏍 <b>Мотокросс — Sant Mateu de Bages</b>\n\nЭтап чемпионата Каталонии по мотокроссу — Can Taule. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Can Taule, Sant Mateu de Bages (Barcelona)"
-    },
-    {
-      "id": "0db4fbe27c",
-      "title": "Motocross Comunidad de Madrid El Molar 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "El Molar",
-      "region": "Madrid",
-      "zone": "Мадрид",
-      "venue": "",
-      "url": "https://fedemadrid.com/wp-content/uploads/2026/01/2026-MOTOCROSS-v_1-3.pdf",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Мадрида по мотокроссу.",
-      "full_ru": "🏍 <b>Мотокросс — El Molar</b>\n\nЭтап чемпионата Мадрида по мотокроссу. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> El Molar (Madrid)"
-    },
-    {
-      "id": "67df751ed5",
-      "title": "Trial Clásico Collado Mediano 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Collado Mediano",
-      "region": "Madrid",
-      "zone": "Мадрид",
-      "venue": "",
-      "url": "https://fedemadrid.com/wp-content/uploads/2026/04/DOSSIER-ASAMBLEA-2026.pdf",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Мадрида по триалу на классических мотоциклах.",
-      "full_ru": "🏍 <b>Триал на классике — Collado Mediano</b>\n\nЭтап чемпионата Мадрида по триалу на классических мотоциклах. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Collado Mediano (Madrid)"
-    },
-    {
-      "id": "3d3e300408",
-      "title": "III Cross Country y Peque TT InterOpen de Xert",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Xert",
-      "region": "Castellón",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Circuito de MX de Xert",
-      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
-      "image_url": null,
-      "short_ru": "Кросс-кантри и детский TT, этап InterOpen федерации Валенсии.",
-      "full_ru": "🏍 <b>Кросс-кантри в Шерте</b>\n\nЭтап InterOpen федерации мотоспорта Валенсии по кросс-кантри, плюс заезды Peque TT для детей. Трасса мотокросса Xert. Организатор — Moto Club Enduraid (Винарос).\n\n📍 <b>Локация:</b> Circuito de MX de Xert, Xert / Шерт (Кастельон)"
-    },
-    {
-      "id": "24ee0baa73",
-      "title": "MotoGP Awards",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "city": "Cheste",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Circuit Ricardo Tormo, Cheste",
-      "url": "https://www.circuitricardotormo.com/eventos/",
-      "image_url": null,
-      "short_ru": "Церемония награждения чемпионов MotoGP сезона 2026 на трассе Рикардо Тормо",
-      "full_ru": "🏆 <b>MotoGP Awards — закрытие сезона в Честе</b>\n\n29 ноября, сразу после финальной гонки Гран-при Comunitat Valenciana, на трассе Рикардо Тормо пройдёт официальная церемония награждения чемпионов MotoGP 2026.\n\nЕсли уже планируете ехать на Гран-при 27–29 ноября — заодно получится застать и финальный аккорд сезона.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе, Валенсия"
-    },
-    {
-      "id": "608a3ec270",
-      "title": "Trial de Can Sagnari — Territorial de Girona",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Сант-Мікель-де-Кампмажор, Жирона",
-      "region": "",
-      "zone": "Каталония",
-      "venue": "Can Sagnari, Sant Miquel de Campmajor (Жирона)",
-      "url": "https://fcm.cat/competicio/calendari-general/",
-      "image_url": null,
-      "short_ru": "29 ноября 2026 в Can Sagnari (Сант-Мікель-де-Кампмажор, Жирона) пройдёт трайл территориального чемпионата, регистрация с 8:00. Организатор — Moto Club Olot.",
-      "full_ru": "🏍 <b>Trial de Can Sagnari — Territorial de Girona</b>\n\n29 ноября 2026 в Can Sagnari (Сант-Мікель-де-Кампмажор, Жирона) пройдёт трайл территориального чемпионата, регистрация с 8:00. Организатор — Moto Club Olot.\n\n📍 <b>Локация:</b> Can Sagnari, Sant Miquel de Campmajor (Жирона)\n\nИсточник: Федерация мотоциклизма Каталонии (FCM)"
-    },
-    {
-      "id": "4d08233578",
-      "title": "Concentración de Motos y Coches Clásicos de Casinos 2026",
-      "date": "2026-11-29",
-      "end_date": null,
-      "city": "Casinos",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Recinto ferial, Avenida de Valencia",
-      "url": "https://www.eventomotor.com/evento/concentracion-motos-coches-clasicos-casinos-2026-11-29",
-      "image_url": null,
-      "short_ru": "Встреча и выставка классических мотоциклов и автомобилей на ярмарочной площади Казиноса, 29 ноября.",
-      "full_ru": "🏍 <b>Классические мотоциклы и автомобили в Казиносе</b>\n\n29 ноября 2026 года на ярмарочной площади Казиноса пройдёт встреча и выставка классических мотоциклов и автомобилей. Время начала и условия участия в источнике не указаны.\n\n📍 <b>Локация:</b> Recinto ferial, Avenida de Valencia, Casinos (Валенсия)\n\nИсточник: EventoMotor"
-    },
-    {
-      "id": "c27c096498",
-      "title": "Tandas libres --- MPS Organisation",
-      "date": "2026-11-30",
-      "end_date": "2026-12-02",
-      "city": "Circuit Ricardo Tormo, Честе",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "",
-      "url": "",
-      "image_url": null,
-      "short_ru": "30.11.2026--02.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- MPS Organisation\". Событие связано с активным участием на мотоциклах и включено в документ тол",
-      "full_ru": "🏍 <b>Tandas libres --- MPS Organisation</b>\n\n30.11.2026--02.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- MPS Organisation\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная новость для Telegram.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
-    },
-    {
-      "id": "97eb11b659",
-      "title": "MotoGP Test",
-      "date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "city": "Cheste",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Circuit Ricardo Tormo, Cheste",
-      "url": "https://www.circuitricardotormo.com/eventos/",
-      "image_url": null,
-      "short_ru": "Тестовый день MotoGP перед межсезоньем в Честе",
-      "full_ru": "🏁 <b>Тесты MotoGP в Честе</b>\n\n1 декабря на Circuit Ricardo Tormo пройдёт официальный тестовый день MotoGP — команды опробуют технику перед следующим сезоном.\n\nЭто не гонка, доступ зрителей обычно ограничен, но для фанатов это шанс поймать паддок-атмосферу недалеко от Валенсии, если организаторы откроют трибуны.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
-    },
-    {
-      "id": "07e80264d3",
-      "title": "Rodada Motor Extremo --- Sevilla",
-      "date": "2026-12-04",
-      "end_date": null,
-      "city": "Circuito de Sevilla, Севилья",
-      "region": "",
-      "zone": "Андалусия",
-      "venue": "Circuito de Sevilla, Севилья",
-      "url": "https://motorextremo.es/producto/rodada-circuito-de-sevilla-viernes-4-diciembre-2026/",
-      "image_url": null,
-      "short_ru": "",
-      "full_ru": "🏍 <b>Rodada Motor Extremo --- Sevilla</b>\n\n\n\n📍 <b>Локация:</b> Circuito de Sevilla, Севилья"
-    },
-    {
-      "id": "f30339c65e",
-      "title": "Tandas libres --- Bike Promotion Europe",
-      "date": "2026-12-04",
-      "end_date": null,
-      "city": "Circuit Ricardo Tormo, Честе",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "",
-      "url": "",
-      "image_url": null,
-      "short_ru": "04.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- Bike Promotion Europe\". Событие связано с активным участием на мотоциклах и включено в документ только как",
-      "full_ru": "🏍 <b>Tandas libres --- Bike Promotion Europe</b>\n\n04.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- Bike Promotion Europe\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная новость для Telegram.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
-    },
     {
       "id": "bda5947503",
       "title": "TT-TR InterOpen de La Nucía",
@@ -308,34 +42,6 @@
       "image_url": null,
       "short_ru": "",
       "full_ru": "🏍 <b>EnduRoc 2026</b>\n\n\n\n📍 <b>Локация:</b> Les Comes, Сурия (Барселона)"
-    },
-    {
-      "id": "674335caa8",
-      "title": "Cross Country Arano-Goizueta 2026",
-      "date": "2026-12-05",
-      "end_date": null,
-      "city": "Goizueta",
-      "region": "Navarra",
-      "zone": "Наварра",
-      "venue": "Arano-Goizueta",
-      "url": "https://www.fnamoto.org/cross-country-arano-goizueta-cambio-fecha-a-05-12-2026/",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Наварры по кросс-кантри.",
-      "full_ru": "🏍 <b>Кросс-кантри — Goizueta</b>\n\nЭтап чемпионата Наварры по кросс-кантри — Arano-Goizueta. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Arano-Goizueta, Goizueta (Navarra)"
-    },
-    {
-      "id": "b39d3aa470",
-      "title": "Rodada Pista Grande FBM - diciembre 2026",
-      "date": "2026-12-05",
-      "end_date": null,
-      "city": "Llucmajor",
-      "region": "Illes Balears",
-      "zone": "Балеары",
-      "venue": "Circuit Mallorca Llucmajor",
-      "url": "https://fbmotos.org/rodada-en-pista-grande/",
-      "image_url": null,
-      "short_ru": "Трек-день на трассе Circuit Mallorca Llucmajor.",
-      "full_ru": "🏁 <b>Трек-день: Circuit Mallorca Llucmajor</b>\n\nОткрытые заезды на большой трассе Circuit Mallorca от Федерации мотоспорта Балеарских островов: катание по сессиям на своём мотоцикле, нужна запись.\n\n📍 <b>Локация:</b> Circuit Mallorca Llucmajor, Llucmajor (Illes Balears)"
     },
     {
       "id": "b8fffa72a3",
@@ -492,6 +198,34 @@
       "full_ru": "🏍 <b>Papanoelada Motera Fraga 2026</b>\n\nМотопапаноэлада входит в рождественскую программу мэрии Фраги. Время и место сбора в источнике не указаны.\n\n📍 <b>Локация:</b> Фрага (Уэска)\n\nИсточник: EventoMotor (Ayuntamiento de Fraga)"
     },
     {
+      "id": "5d6b5a9eeb",
+      "title": "Papanoelada Motera de Santa Coloma de Gramenet 2026",
+      "date": "2026-12-12",
+      "end_date": null,
+      "city": "Santa Coloma de Gramenet",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Parque Euros, напротив отеля Ibis",
+      "url": "https://motoruta.es/eventos-moteros/6a-papanoelada-motera-de-santa-coloma-de-gramenet-2026",
+      "image_url": null,
+      "short_ru": "Благотворительный выезд Санта-Клаусов под Барселоной",
+      "full_ru": "🏍 <b>Papanoelada Motera de Santa Coloma de Gramenet 2026</b>\n\nСуббота 12 декабря, старт в 17:00. Взять новую игрушку (не военную), средства гигиены или корм для приютов. Регистрация по WhatsApp у организатора (Bikers Solidarios de Santako).\n\n📍 <b>Локация:</b> Parque Euros, напротив отеля Ibis\n\nИсточник: MotoRuta"
+    },
+    {
+      "id": "2583ab42f8",
+      "title": "Papanoelada Motera de León 2026",
+      "date": "2026-12-12",
+      "end_date": null,
+      "city": "León",
+      "region": "",
+      "zone": "Кастилия-и-Леон",
+      "venue": "Парковка у Estadio Reino de León",
+      "url": "https://ahoraleon.com/papanoelada-motera-leon-2026/",
+      "image_url": null,
+      "short_ru": "Мотопарад Санта-Клаусов в Леоне",
+      "full_ru": "🏍 <b>Papanoelada Motera de León 2026</b>\n\nСбор в 16:30, старт в 18:15. Праздник в павильоне La Torre, вход 5 €. Сбор идёт ассоциации редких заболеваний.\n\n📍 <b>Локация:</b> Парковка у Estadio Reino de León\n\nИсточник: Ahora León"
+    },
+    {
       "id": "90057a3adb",
       "title": "Tandas libres --- JMR RACING EVENTS",
       "date": "2026-12-13",
@@ -579,7 +313,7 @@
       "id": "776e0b7de1",
       "title": "Tandas libres --- Riderspirit",
       "date": "2026-12-18",
-      "end_date": null,
+      "end_date": "2026-12-20",
       "city": "Circuito de Cartagena, Мурсия",
       "region": "",
       "zone": "Мурсия",
@@ -616,6 +350,20 @@
       "image_url": null,
       "short_ru": "Благотворительный мотопробег Санта-Клаусов со сбором игрушек в Алькорконе, 19 декабря.",
       "full_ru": "🏍 <b>III Papanoelada Solidaria в Алькорконе</b>\n\n19 декабря 2026 года на ярмарочной площади Алькоркона пройдёт третья благотворительная «Папаноэлада»: мотоциклисты в костюмах Санта-Клауса собирают игрушки для детей. Время сбора в источнике не указано.\n\n📍 <b>Локация:</b> Recinto Ferial de Alcorcón (Мадрид)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "86e69313b5",
+      "title": "Papanoelada Motera Solidaria de Xàtiva 2026",
+      "date": "2026-12-19",
+      "end_date": null,
+      "city": "Xàtiva",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Alameda de Xàtiva, у почты",
+      "url": "https://www.valenciabonita.es/2026/11/30/papanoelada-motera-xativa-2026/",
+      "image_url": null,
+      "short_ru": "Новогодний мотопробег в Хативе",
+      "full_ru": "🏍 <b>Papanoelada Motera Solidaria de Xàtiva 2026</b>\n\nСуббота 19 декабря: сбор и регистрация с 10:00 (до 10:45), старт в 11:00, финиш около 13:00. Костюм Санты, сбор пожертвований на миоэлектрические протезы.\n\n📍 <b>Локация:</b> Alameda de Xàtiva, у почты\n\nИсточник: Valencia Bonita"
     },
     {
       "id": "9d45699fa8",
@@ -674,6 +422,34 @@
       "full_ru": "🏍 <b>Papanoelada Solidaria APM Family Riders 2026</b>\n\nБлаготворительная папаноэлада клуба APM Family Riders в Мадриде. Нужна регистрация у организатора. Время и маршрут в источнике не указаны.\n\n📍 <b>Локация:</b> Plaza Felipe II, Мадрид\n\nИсточник: EventoMotor (APM Family Riders)"
     },
     {
+      "id": "4bee3fcdfb",
+      "title": "Papanoelada Motera Solidaria de València 2026 (XI)",
+      "date": "2026-12-20",
+      "end_date": null,
+      "city": "Valencia",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Парковка C.D. Safranar, Bulevar Sur, Валенсия",
+      "url": "https://www.valenciabonita.es/2026/11/28/papanoelada-motera-solidaria-valencia-2026/",
+      "image_url": null,
+      "short_ru": "Мотопарад Санта-Клаусов в Валенсии, старт в 16:00",
+      "full_ru": "🏍 <b>Papanoelada Motera Solidaria de València 2026 (XI)</b>\n\nВоскресенье 20 декабря, старт в 16:00, около четырёх часов. Участие: на мотоцикле, в костюме Санты и с подарком (без упаковки, мягкие игрушки не берут). Подарки передадут Casa Ronald McDonald Valencia и ASPANION.\n\n📍 <b>Локация:</b> Парковка C.D. Safranar, Bulevar Sur, Валенсия\n\nИсточник: Valencia Bonita"
+    },
+    {
+      "id": "ad323a803e",
+      "title": "V Papanoelada Motera Roquetas de Mar 2026",
+      "date": "2026-12-20",
+      "end_date": null,
+      "city": "Roquetas de Mar",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Oficina de Turismo, Urbanización de Roquetas de Mar",
+      "url": "https://www.eventomotor.com/evento/v-papanoelada-roquetas-mar-2026-12-20",
+      "image_url": null,
+      "short_ru": "Новогодний мотовыезд в Альмерии",
+      "full_ru": "🏍 <b>V Papanoelada Motera Roquetas de Mar 2026</b>\n\nВыезд мотоциклистов в костюмах Санты 20 декабря. Время и взнос в источнике не указаны.\n\n📍 <b>Локация:</b> Oficina de Turismo, Urbanización de Roquetas de Mar\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "6eb69d0a55",
       "title": "Papanoelada Moteira Valadouro 2026",
       "date": "2026-12-24",
@@ -730,6 +506,34 @@
       "full_ru": "🏍 <b>X-Trial в Памплоне</b>\n\nСоревнование по индор-триалу на арене Navarra Arena. Информация — от Федерации мотоциклизма Наварры.\n\n📍 <b>Локация:</b> Navarra Arena, Pamplona (Наварра)"
     },
     {
+      "id": "6f83cd6013",
+      "title": "X Papanoelada Motera de Zamora",
+      "date": "2026-12-27",
+      "end_date": null,
+      "city": "Zamora",
+      "region": "",
+      "zone": "Кастилия-и-Леон",
+      "venue": "Plaza Mayor, Самора",
+      "url": "https://www.zamoranews.com/deportes/deporteszamoramotor/x-papanoelada-motera-llenara-zamora-motos-solidaridad-espiritu-navideno-27-diciembre/20261117131952423468.html",
+      "image_url": null,
+      "short_ru": "Новогодний мотопробег в Саморе",
+      "full_ru": "🏍 <b>X Papanoelada Motera de Zamora</b>\n\nСбор в 11:00, выезд по городу в 12:00. Можно принести продукты для банка еды.\n\n📍 <b>Локация:</b> Plaza Mayor, Самора\n\nИсточник: ZamoraNews"
+    },
+    {
+      "id": "9acd7a26ab",
+      "title": "Rehm Race Days — Cartagena, конец 2026",
+      "date": "2026-12-27",
+      "end_date": "2026-12-31",
+      "city": "Cartagena",
+      "region": "",
+      "zone": "Мурсия",
+      "venue": "Circuito de Cartagena",
+      "url": "https://www.eventomotor.com/evento/rehm-race-days-cartagena-iv-2026-12-27",
+      "image_url": null,
+      "short_ru": "Трек-дни в Картахене 27–31 декабря",
+      "full_ru": "🏍 <b>Rehm Race Days — Cartagena, конец 2026</b>\n\nТренировочные заезды для мотоциклов с Rehm Race Days. Цены уточняйте у организатора.\n\n📍 <b>Локация:</b> Circuito de Cartagena\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "788697b4d4",
       "title": "PPO Track Days — Ricardo Tormo, январь 2027",
       "date": "2027-01-03",
@@ -758,6 +562,48 @@
       "full_ru": "🏍 <b>Зимний слёт «La Leyenda Continúa»</b>\n\nМотоциклетный слёт зимой в Канталехо с программой и в соседних городках провинции Сеговия.\n\n📍 <b>Локация:</b> Cantalejo (Сеговия)"
     },
     {
+      "id": "f10720fdc2",
+      "title": "La Primera del Año 2027 · Almansa",
+      "date": "2027-01-10",
+      "end_date": null,
+      "city": "Almansa",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Recinto Ferial de Almansa",
+      "url": "https://www.eventomotor.com/evento/la-primera-del-ano-almansa-2027-01-10",
+      "image_url": null,
+      "short_ru": "Первая мотовстреча года в Альмансе",
+      "full_ru": "🏍 <b>La Primera del Año 2027 · Almansa</b>\n\nМотоконцентрация 10 января. Программа и взнос в источнике не указаны.\n\n📍 <b>Локация:</b> Recinto Ferial de Almansa\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "62f8f6f699",
+      "title": "motoRRaid Cartagena VIP Open Track — январь 2027",
+      "date": "2027-01-11",
+      "end_date": "2027-01-16",
+      "city": "Cartagena",
+      "region": "",
+      "zone": "Мурсия",
+      "venue": "Circuito de Cartagena",
+      "url": "https://www.eventomotor.com/evento/motorraid-cartagena-vip-open-track-2027-01-11",
+      "image_url": null,
+      "short_ru": "Трек-дни в Картахене 11–16 января",
+      "full_ru": "🏍 <b>motoRRaid Cartagena VIP Open Track — январь 2027</b>\n\nOpen track от motoRRaid. Цены уточняйте у организатора.\n\n📍 <b>Локация:</b> Circuito de Cartagena\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "040e434e5a",
+      "title": "Pingüinos 2027",
+      "date": "2027-01-13",
+      "end_date": "2027-01-17",
+      "city": "Valladolid",
+      "region": "",
+      "zone": "Кастилия-и-Леон",
+      "venue": "Antigua Hípica Militar, Вальядолид",
+      "url": "https://www.eventomotor.com/evento/pinguinos-2027-01-13",
+      "image_url": null,
+      "short_ru": "Большой зимний мотослёт в Вальядолиде",
+      "full_ru": "🏍 <b>Pingüinos 2027</b>\n\nЗимняя мотоконцентрация 13–17 января. Взнос уточняйте у организатора.\n\n📍 <b>Локация:</b> Antigua Hípica Militar, Вальядолид\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "5a569b7638",
       "title": "Concentración Motera Internacional Motauros 2027",
       "date": "2027-01-14",
@@ -770,6 +616,34 @@
       "image_url": null,
       "short_ru": "Международный зимний мотослёт Motauros в Тордесильясе.",
       "full_ru": "🏍 <b>Motauros — международный зимний слёт</b>\n\nМеждународная мотоконцентрация Motauros в Тордесильясе, с 14 по 17 января. Место проведения организаторы пока уточняют.\n\n📍 <b>Локация:</b> Tordesillas (Вальядолид)"
+    },
+    {
+      "id": "d68c6b300b",
+      "title": "IV Concentración Invernal El Cuervo de Sevilla 2027",
+      "date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "city": "El Cuervo de Sevilla",
+      "region": "",
+      "zone": "Андалусия",
+      "venue": "El Cuervo (площадка уточняется)",
+      "url": "https://www.eventomotor.com/evento/iv-concentracion-invernal-el-cuervo-de-sevilla-2027-01-15",
+      "image_url": null,
+      "short_ru": "Зимний слёт в провинции Севилья",
+      "full_ru": "🏍 <b>IV Concentración Invernal El Cuervo de Sevilla 2027</b>\n\nЗимняя мотоконцентрация 15–17 января. Площадка ещё не объявлена.\n\n📍 <b>Локация:</b> El Cuervo (площадка уточняется)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "2dfd2e838e",
+      "title": "PPO Track Days — Valencia VIP + SBK Test, январь 2027",
+      "date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "city": "Cheste",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Circuit Ricardo Tormo",
+      "url": "https://www.eventomotor.com/evento/ppo-valencia-vip-sbk-test-2027-01-16",
+      "image_url": null,
+      "short_ru": "Трек-дни на Ricardo Tormo 16–17 января",
+      "full_ru": "🏍 <b>PPO Track Days — Valencia VIP + SBK Test, январь 2027</b>\n\nЗаезды PPO Track Days в Честе. Цены уточняйте у организатора.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo\n\nИсточник: EventoMotor"
     },
     {
       "id": "25ee1e2bec",
@@ -800,6 +674,20 @@
       "full_ru": "🏍 <b>Jabalinera — слёт классических мотоциклов</b>\n\nДевятнадцатая Jabalinera собирает классические мотоциклы в Алседе (Кантабрия) с 22 по 24 января.\n\n📍 <b>Локация:</b> Hotel Balneario de Alceda, Corvera de Toranzo (Кантабрия)"
     },
     {
+      "id": "2113a44f7b",
+      "title": "FIM SuperEnduro GP de España 2027 — Bizkaia Arena",
+      "date": "2027-01-23",
+      "end_date": null,
+      "city": "Barakaldo",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Bizkaia Arena",
+      "url": "https://www.eventomotor.com/evento/fim-superenduro-gp-espana-bizkaia-arena-2027-01-23",
+      "image_url": null,
+      "short_ru": "Чемпионат мира SuperEnduro под Бильбао",
+      "full_ru": "🏍 <b>FIM SuperEnduro GP de España 2027 — Bizkaia Arena</b>\n\nЭтап SuperEnduro GP 23 января. Билеты уточняйте у организатора.\n\n📍 <b>Локация:</b> Bizkaia Arena\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "1af4f14551",
       "title": "Concentración Motera Invernal «El Lince»",
       "date": "2027-01-29",
@@ -826,6 +714,20 @@
       "image_url": null,
       "short_ru": "С 30 января по 2 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. Формат на 2 или 4 дня.",
       "full_ru": "🏍 <b>Tandas Bike Promotion Valencia — 30 января–2 февраля 2027</b>\n\nС 30 января по 2 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. Формат на 2 или 4 дня.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
+    },
+    {
+      "id": "340344f3cd",
+      "title": "42ª Concentración Invernal de Motos Villa de Rota 2027",
+      "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "city": "Rota",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Rota, Кадис (площадка уточняется)",
+      "url": "https://www.eventomotor.com/evento/42-concentracion-invernal-motos-villa-rota-2027-02-05",
+      "image_url": null,
+      "short_ru": "Зимний слёт в Роте",
+      "full_ru": "🏍 <b>42ª Concentración Invernal de Motos Villa de Rota 2027</b>\n\n42-й зимний мотослёт, 5–7 февраля. Программа ещё не объявлена.\n\n📍 <b>Локация:</b> Rota, Кадис (площадка уточняется)\n\nИсточник: EventoMotor"
     },
     {
       "id": "b43704e1ad",
@@ -924,9 +826,199 @@
       "image_url": null,
       "short_ru": "Этап чемпионата мира (S1GP, S2) и Европы (S4, SM Junior) по супермото в Албайде, 10–11 апреля 2027.",
       "full_ru": "🏍 <b>Чемпионат мира и Европы по супермото в Албайде</b>\n\n10–11 апреля 2027 года в Албайде пройдёт этап чемпионата мира FIM по супермото (классы S1GP и S2) и чемпионата Европы (S4 и SM Junior). Организатор Moto Club Ciutat d'Albaida. Цены билетов и расписание пока не опубликованы.\n\n📍 <b>Локация:</b> Albaida (Валенсия)\n\nИсточник: FMCV"
+    },
+    {
+      "id": "c1cebb9a6b",
+      "title": "II Concentración Motera Marcos Elvis 2027",
+      "date": "2027-04-10",
+      "end_date": null,
+      "city": "Pedro Muñoz",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Pedro Muñoz, Сьюдад-Реаль",
+      "url": "https://www.eventomotor.com/evento/ii-concentracion-motera-marcos-elvis-2027-04-10",
+      "image_url": null,
+      "short_ru": "Мотовстреча в Ла-Манче",
+      "full_ru": "🏍 <b>II Concentración Motera Marcos Elvis 2027</b>\n\nМотоконцентрация 10 апреля. Программа в источнике не указана.\n\n📍 <b>Локация:</b> Pedro Muñoz, Сьюдад-Реаль\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "7cc637401f",
+      "title": "Campeonato de España de Trial — Aitona 2027",
+      "date": "2027-04-11",
+      "end_date": null,
+      "city": "Aitona",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Aitona, Льейда",
+      "url": "https://fcm.cat/competicio/calendari-general/",
+      "image_url": null,
+      "short_ru": "Чемпионат Испании по триалу",
+      "full_ru": "🏍 <b>Campeonato de España de Trial — Aitona 2027</b>\n\nЭтап чемпионата Испании по триалу 11 апреля.\n\n📍 <b>Локация:</b> Aitona, Льейда\n\nИсточник: Федерация мотоспорта Каталонии"
+    },
+    {
+      "id": "b72e6c121d",
+      "title": "XLVI Concentración Nacional Colònia de Sant Jordi 2027",
+      "date": "2027-04-15",
+      "end_date": "2027-04-18",
+      "city": "Ses Salines",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Colònia de Sant Jordi, Майорка",
+      "url": "https://www.eventomotor.com/evento/xlvi-concentracion-nacional-colonia-sant-jordi-2027-04-15",
+      "image_url": null,
+      "short_ru": "Слёт на Майорке",
+      "full_ru": "🏍 <b>XLVI Concentración Nacional Colònia de Sant Jordi 2027</b>\n\nНациональная мотоконцентрация 15–18 апреля.\n\n📍 <b>Локация:</b> Colònia de Sant Jordi, Майорка\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "ddbd9660d1",
+      "title": "XXX Concentración de Motos Valadouro 2027",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "city": "Ferreira do Valadouro",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Ferreira do Valadouro, Луго",
+      "url": "https://www.eventomotor.com/evento/concentracion-motos-valadouro-2027-04-30",
+      "image_url": null,
+      "short_ru": "30-й слёт в Галисии",
+      "full_ru": "🏍 <b>XXX Concentración de Motos Valadouro 2027</b>\n\nМотоконцентрация 30 апреля – 2 мая.\n\n📍 <b>Локация:</b> Ferreira do Valadouro, Луго\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "61d1a08484",
+      "title": "Copa de España de MiniVelocidad — Aspar Circuit 2027",
+      "date": "2027-05-08",
+      "end_date": "2027-05-09",
+      "city": "Valencia",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Aspar Circuit, Валенсия",
+      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
+      "image_url": null,
+      "short_ru": "Кубок Испании по мини-скорости",
+      "full_ru": "🏍 <b>Copa de España de MiniVelocidad — Aspar Circuit 2027</b>\n\nГонки минимото 8–9 мая.\n\n📍 <b>Локация:</b> Aspar Circuit, Валенсия\n\nИсточник: FMCV"
+    },
+    {
+      "id": "f1668182af",
+      "title": "Campeonato de España de Velocidad (CEV) — Ricardo Tormo 2027",
+      "date": "2027-05-13",
+      "end_date": "2027-05-16",
+      "city": "Cheste",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Circuit Ricardo Tormo",
+      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
+      "image_url": null,
+      "short_ru": "Чемпионат Испании по шоссейно-кольцевым гонкам",
+      "full_ru": "🏍 <b>Campeonato de España de Velocidad (CEV) — Ricardo Tormo 2027</b>\n\nЭтап чемпионата Испании по скорости, 13–16 мая.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo\n\nИсточник: FMCV"
+    },
+    {
+      "id": "aad47c6d94",
+      "title": "Hot Rally San Javier 2027",
+      "date": "2027-05-27",
+      "end_date": "2027-05-30",
+      "city": "San Javier",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Santiago de la Ribera, Мурсия",
+      "url": "https://www.eventomotor.com/evento/hot-rally-san-javier-2027-05-27",
+      "image_url": null,
+      "short_ru": "Мотофестиваль на Мар-Менор",
+      "full_ru": "🏍 <b>Hot Rally San Javier 2027</b>\n\nМотоконцентрация 27–30 мая. Взнос и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Santiago de la Ribera, Мурсия\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "032df04d69",
+      "title": "Copa de España de MiniVelocidad — Villena 2027",
+      "date": "2027-06-19",
+      "end_date": "2027-06-20",
+      "city": "Villena",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "MIR Racing Villena Circuit, Аликанте",
+      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
+      "image_url": null,
+      "short_ru": "Кубок Испании по мини-скорости в Вильене",
+      "full_ru": "🏍 <b>Copa de España de MiniVelocidad — Villena 2027</b>\n\nГонки минимото 19–20 июня.\n\n📍 <b>Локация:</b> MIR Racing Villena Circuit, Аликанте\n\nИсточник: FMCV"
+    },
+    {
+      "id": "8de8fc083d",
+      "title": "Campeonato de España de Enduro — Caserres 2027",
+      "date": "2027-10-02",
+      "end_date": "2027-10-03",
+      "city": "Caserres",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Caserres, Барселона",
+      "url": "https://fcm.cat/competicio/calendari-general/",
+      "image_url": null,
+      "short_ru": "Чемпионат Испании по эндуро",
+      "full_ru": "🏍 <b>Campeonato de España de Enduro — Caserres 2027</b>\n\nДвухдневный этап чемпионата Испании по эндуро, 2–3 октября.\n\n📍 <b>Локация:</b> Caserres, Барселона\n\nИсточник: Федерация мотоспорта Каталонии"
+    },
+    {
+      "id": "ec5049a8dd",
+      "title": "Copa de España de Todo Terreno Clásico — Sant Mateu 2027",
+      "date": "2027-11-06",
+      "end_date": "2027-11-07",
+      "city": "Sant Mateu",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Sant Mateu, Кастельон",
+      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
+      "image_url": null,
+      "short_ru": "Классическое эндуро в Кастельоне",
+      "full_ru": "🏍 <b>Copa de España de Todo Terreno Clásico — Sant Mateu 2027</b>\n\nДвухдневный этап кубка Испании по классическому офф-роуду, 6–7 ноября.\n\n📍 <b>Локация:</b> Sant Mateu, Кастельон\n\nИсточник: FMCV"
+    },
+    {
+      "id": "b5b6ce875b",
+      "title": "MotoGP — Гран-при Валенсии 2027",
+      "date": "2027-11-26",
+      "end_date": "2027-11-28",
+      "city": "Cheste",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Circuit Ricardo Tormo",
+      "url": "https://fmcv.es/calendario/todas-las-pruebas/",
+      "image_url": null,
+      "short_ru": "MotoGP в Честе 26–28 ноября 2027",
+      "full_ru": "🏍 <b>MotoGP — Гран-при Валенсии 2027</b>\n\nЭтап чемпионата мира MotoGP на Ricardo Tormo, 26–28 ноября 2027 по календарю федерации.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo\n\nИсточник: FMCV"
     }
   ],
   "news": [
+    {
+      "title": "Yamaha хочет вернуть дорожную R1",
+      "url": "https://soymotero.net/noticia/la-yamaha-r1-podria-estar-de-vuelta-en-2027/",
+      "post_ru": "🏁 <b>Yamaha хочет вернуть дорожную R1</b>\n\nГлава Yamaha Motor Europe Оливье Прево в интервью 1000PS признал, что убрать дорожную версию R1 было не лучшей идеей: после Euro 5+ осталась только трековая.\n\n«Хотим вернуться, но из-за сложности это требует времени», объяснил он. Даты и характеристики не названы.\n\nИсточник: SoyMotero",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Франция: радар, который по шуму находит нарушителя, получил сертификат",
+      "url": "https://www.motociclismo.es/noticias/radar-identifica-motos-por-ruido-avanza-en-francia-significa-cuando-podra-multar_337270_102.html",
+      "post_ru": "🔊 <b>Франция: радар, который по шуму находит нарушителя, получил сертификат</b>\n\nПрибор dBFlash City измеряет шум, определяет, какая машина или мотоцикл его издаёт, и читает номер. Порог в городе при лимите до 50 км/ч: 85 дБ(A), штраф за шум 135 €.\n\nАвтоматических штрафов с этого прибора пока нет: нужна законодательная база, производитель ждёт её в 2027 году. В Испании правила не меняются, но тем, кто едет во Францию, стоит знать.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Продажи в ноябре: 8 из 10 самых популярных мотоциклов китайские",
+      "url": "https://www.motociclismo.es/noticias/esta-es-moto-mas-vendida-en-noviembre-este-pais-domina-mercado-en-espana_337168_102.html",
+      "post_ru": "🇨🇳 <b>Продажи в ноябре: 8 из 10 самых популярных мотоциклов китайские</b>\n\nВ рейтинге мотоциклов с коробкой передач (без скутеров) первое место у Zontes 703 R: 343 регистрации. Дальше Voge 125 RS (275) и Kove 800X Pro (265).\n\nПервые восемь мест заняли Zontes, Voge, Kove и Cyclone. Из остальных в десятку попали только BMW R 1300 RT (158) и Yamaha Ténéré 700 (124).\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Бензин 95 около 1,47 € за литр: минимум с июня",
+      "url": "https://www.motociclismo.es/noticias/gasolina-llega-en-diciembre-su-precio-mas-bajo-verano_337404_102.html",
+      "post_ru": "⛽ <b>Бензин 95 около 1,47 € за литр: минимум с июня</b>\n\nПо данным Министерства экологического перехода, средняя цена 95-го опустилась примерно до 1,47 €. За неделю минус 2,4%, за месяц минус 14,4%.\n\nВ декабре ещё действует налоговая скидка 20 центов с литра. Цены заметно различаются между заправками и провинциями.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Алкоконтроли перед Рождеством: до 1 000 € и 6 баллов",
+      "url": "https://www.motor16.com/las-ultimas-noticias/controles-alcoholemia-navidad/",
+      "post_ru": "🍷 <b>Алкоконтроли перед Рождеством: до 1 000 € и 6 баллов</b>\n\nGuardia Civil усиливает проверки, а общенациональная кампания DGT пройдёт с 14 по 20 декабря. Лимиты и штрафы для мотоцикла те же, что для машины.\n\nЛимит в выдохе: 0,25 мг/л, для водителей со стажем до 2 лет 0,15 мг/л. Превышение: 500 € и 4 балла, при двукратном превышении 1 000 € и 6 баллов. Выше 0,60 мг/л это уже уголовное дело.\n\nПомните и про утро: после вечернего застолья тест может быть положительным даже после сна.\n\nИсточник: Motor16",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Ноябрь: погибших мотоциклистов 14 вместо 20",
+      "url": "https://www.motosan.es/motos/noviembre-deja-una-noticia-esperanzadora-para-los-motoristas/",
+      "post_ru": "📉 <b>Ноябрь: погибших мотоциклистов 14 вместо 20</b>\n\nПо балансу DGT, в ноябре на междугородних дорогах погибли 14 мотоциклистов против 20 годом ранее, минус 30%. Всего на дорогах погиб 81 человек, на одного больше, чем в ноябре 2025.\n\nПочти 7 из 10 жертв приходятся на обычные дороги, не автомагистрали. Там на мотоцикле стоит быть особенно внимательным: слепые повороты, перекрёстки, гравий.\n\nИсточник: Motosan, данные DGT",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
     {
       "title": "Как читать асфальт зимой: где мотоцикл теряет сцепление",
       "url": "https://soymotero.net/motoguia/como-leer-el-asfalto-en-moto-las-pistas-que-te-avisan-de-que-tus-neumaticos-pueden-perder-agarre/",
@@ -938,6 +1030,18 @@
       "url": "https://www.motociclismo.es/novedades/harley-davidson-presenta-tres-nuevas-motos-2027-motor-1923-cc-117-cv-frenos-brembo_336790_102.html",
       "post_ru": "🇺🇸 <b>Harley-Davidson Road King ST, Street Glide ST и Road Glide ST 2027: 1 923 см³ и 117 л. с.</b>\n\nHarley показала три спортивных туринга на 2027 год. У всех мотор Milwaukee-Eight 117 High Output: 1 923 см³, 117 л. с. при 5 020 об/мин и 178 Нм. Это на 12% мощнее обычных Street Glide и Road Glide.\n\nТормоза Brembo с радиальными суппортами и дисками 320 мм, перевёрнутая вилка Showa 47 мм, кофры на 68 литров. В электронике ABS в повороте, трекшн-контроль и контроль давления в шинах. Road King ST легче прошлой Road King Special примерно на 9 кг, у двух других экран 12,3 дюйма.\n\nЦены в источнике не указаны.\n\nИсточник: Motociclismo",
       "created_at": "2026-11-30T02:25:07.047Z"
+    },
+    {
+      "title": "ЕС не будет требовать ITV для мотоциклов, но в Испании он остаётся",
+      "url": "https://soymotero.net/noticia/la-union-europea-no-obligara-a-que-las-motos-pasen-itv/",
+      "post_ru": "🔧 <b>ЕС не будет требовать ITV для мотоциклов, но в Испании он остаётся</b>\n\n2 декабря Европарламент и Совет ЕС предварительно договорились о реформе техосмотра. Обязательного для всего ЕС ITV мотоциклов не будет: каждая страна решает сама.\n\nДля Испании ничего не меняется. Первый осмотр мотоцикла через 4 года после регистрации, дальше раз в 2 года. Ежегодным после 10 лет он не становится.\n\nСоглашение ещё должны официально утвердить. Новый временный сертификат для осмотра в другой стране ЕС на мотоциклы не распространяется.\n\nИсточник: SoyMotero, Motociclismo",
+      "created_at": "2026-12-07T05:53:00.610Z"
+    },
+    {
+      "title": "Возвращение с длинных выходных 8 декабря: когда не стоит выезжать",
+      "url": "https://www.motociclismo.es/noticias/dgt-activa-hoy-operativo-puente-horas-conviene-evitar-si-viajas_337293_102.html",
+      "post_ru": "🚦 <b>Возвращение с длинных выходных 8 декабря: когда не стоит выезжать</b>\n\nСпецоперация DGT действует до полуночи вторника 8 декабря. Всего за праздники ждали 7,5 млн дальних поездок. Во вторник вторая волна возвращения, особенно там, где понедельник был выходным (Мадрид, Андалусия). Самые плотные часы: с 16:00 до 23:00.\n\nНапоминание от DGT: на автовиа в пробке, когда подъезжают экстренные службы, нужно освободить коридор. Это касается и мотоциклистов.\n\nПеред дорогой проверьте давление в шинах и оденьтесь по холоду.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-07T05:53:00.598Z"
     },
     {
       "title": "Франция ввела знак для езды между рядами: 50 км/ч, а в стоящей пробке 30",
@@ -1118,54 +1222,6 @@
       "url": "https://www.motociclismo.es/noticias/voge-sorprende-con-nueva-deportiva-cuatro-cilindros-99-cv-es-660rr_335528_102.html",
       "post_ru": "🆕 <b>VOGE: три новинки, которые приедут в Испанию в 2027 году</b>\n\n• <b>660RR</b> — спортбайк с рядной «четвёркой» 662,8 куб. см: 99 л. с. при 11 500 об/мин, 64 Н·м, тормоза с компонентами Brembo, ABS, антипробуксовка, TFT-дисплей. В Испании ожидается в первом полугодии 2027, цена не объявлена.\n• <b>625 CU</b> — новый кастом на 625 куб. см и 54 л. с., вторая версия 625 CU AMT с автоматизированной коробкой.\n• <b>800R</b> — нейкед с двухцилиндровым мотором 798 куб. см и около 94 л. с.\n\nЦены на все три модели пока не названы.\n\nИсточник: Motociclismo",
       "created_at": "2026-11-12T11:56:30.124Z"
-    },
-    {
-      "title": "DGT штрафует 200 € и 6 баллов за обгон велосипедистов: что изменилось",
-      "url": "https://www.motociclismo.es/noticias/la-dgt-ya-esta-multando-con-200-y-6-puntos-por-no-respetar-las-nuevas-normas-con-los-ciclistas_335922_102.html",
-      "post_ru": "🚴 <b>Новые правила обгона велосипедистов</b>\n\nС нового регламента (Real Decreto 518/2026) за обгон велосипедистов действуют жёсткие требования, и Guardia Civil уже штрафует. Каждое нарушение — <b>200 € и 6 баллов</b>.\n\n<b>Вне города:</b>\n• на время обгона нужно сбросить скорость минимум на 20 км/ч ниже лимита (на участке 90 км/ч — не больше 70)\n• боковой интервал не менее 1,5 м\n• если в вашем направлении больше одной полосы, на обгон нужно полностью перестроиться в другую полосу\n\n<b>В городе:</b> до велосипедиста впереди в той же полосе — не менее 5 м.\n\nВ источнике речь идёт о «моторных транспортных средствах» и автомобилях, отдельно про мотоциклы там не сказано. На побережье Коста-Бланки велосипедистов много, так что сбросить скорость при обгоне стоит в любом случае.\n\nИсточник: Motociclismo",
-      "created_at": "2026-11-12T11:56:30.124Z"
-    },
-    {
-      "title": "Штрафы для мотоциклистов: где 200 € без баллов, а где 200 € и 4 балла",
-      "url": "https://www.motor16.com/las-ultimas-noticias/multas-moto-sin-puntos-dgt/",
-      "post_ru": "⚖️ <b>Какие штрафы для мотоциклистов с потерей баллов, а какие без</b>\n\nПо новому регламенту (Real Decreto 518/2026) DGT разделяет нарушения так:\n\n<b>200 € без снятия баллов:</b>\n• нет перчаток за городом (у водителя или пассажира)\n• открытая обувь без фиксации пальцев и пятки\n• пассажир без перчаток или в неподходящей обуви\n\n<b>200 € и баллы:</b>\n• езда без шлема или с плохо застёгнутым ремешком — 200 € и 4 балла\n• другие нарушения на мотоцикле, по данным издания, — 2 или 6 баллов\n\nЕсли заплатить в течение 20 дней после уведомления и отказаться от обжалования, штраф в 200 € снижается до 100 €.\n\nИсточник: Motor16",
-      "created_at": "2026-11-12T11:56:30.124Z"
-    },
-    {
-      "title": "Triumph Black Days 2026: скидки до 4 000 € на Tiger 1200, заказы 16–30 ноября",
-      "url": "https://www.motociclismo.es/noticias/triumph-lanza-descuentos-hasta-4000-euros-en-sus-motos-por-black-friday-2026_335873_102.html",
-      "post_ru": "🏷 <b>Triumph Black Days в Испании</b>\n\nУ официальных дилеров Triumph в Испании идут «чёрные дни»: заказать байк со скидкой можно с <b>16 по 30 ноября</b>, зарегистрировать — с 17 ноября по 15 декабря. Акция на более чем 160 мотоциклов из наличия.\n\n<b>Максимальные скидки:</b>\n• Tiger 1200 — до 4 000 €\n• Tiger 900 — до 3 000 €\n• Street Triple 765 (включая RS и RX) — до 1 500 €\n\nВ акции также участвуют модели 400 куб. см (Speed 400, Tracker, Thruxton, Scrambler 400 X/XC), семейство 660 (Trident, Tiger Sport, Daytona 660) и часть Bonneville. На экипировку и аксессуары — до 30%.\n\nКонкретная скидка зависит от модели, версии и наличия у дилера, поэтому сумму стоит уточнять в салоне.\n\nИсточник: Motociclismo",
-      "created_at": "2026-11-12T11:56:30.121Z"
-    },
-    {
-      "title": "Harley-Davidson Sprint 440: самый доступный «Харлей», 27 л. с., около 5 800 €",
-      "url": "https://www.hdmotori.it/harley-davidson-sprint-440-eicma-2026-caratteristiche/",
-      "post_ru": "🏍 <b>Harley-Davidson Sprint 440 — дебют на EICMA</b>\n\nВ Милане показали самый доступный Harley-Davidson: одноцилиндровый мотор <b>440 куб. см</b> (тот же, что на X440, его делают вместе с Hero MotoCorp в Индии), <b>27 л. с.</b> (20 кВт) и 38 Н·м.\n\nЦена по данным итальянских и испанских сайтов — около <b>5 800–5 900 €</b> (источники расходятся на 100 €). По мощности байк укладывается в лимит категории A2 (35 кВт), но официального подтверждения для Испании пока нет.\n\nВ США продажи обещают весной 2027 года; когда модель появится в Испании, производитель не называл.\n\nИсточник: HD Motori, Motorcycle.com",
-      "created_at": "2026-11-09T01:10:25.136Z"
-    },
-    {
-      "title": "Перчатки на мотоцикле: с 1 октября обязательны за городом, штраф 200 €",
-      "url": "https://www.motofichas.com/noticias/7735-reglamento-general-dgt-1-octubre-2026",
-      "post_ru": "🧤 <b>Что с 1 октября 2026 изменилось для мотоциклистов</b>\n\nС 1 октября в силе новая редакция Общего регламента дорожного движения. Главное для тех, кто за рулём мотоцикла:\n\n• <b>Перчатки</b> — обязательны только <b>вне населённых пунктов</b> (в городе их не требуют). Штраф за езду без них — <b>200 €</b>. Пока не вышел министерский приказ о «гомологированных» перчатках, достаточно обычных защитных перчаток, какие носят сейчас.\n• <b>Закрытая обувь</b>, полностью закрывающая стопу, — на любых дорогах. Специальные мотоботы не требуются.\n• <b>Шлем</b> — требование «гомологированный» вступает в силу только с 1 октября 2027. Шлемы ECE 22.06 подходят, ECE 22.05 остаются действительными.\n• <b>Обочина в пробке</b> — можно ехать по правой обочине, но только там, где это разрешено знаком, и не быстрее 30 км/ч.\n• Светоотражающий жилет обязателен для тех, кто ездит на мотоцикле по работе (штраф 200 €).\n\nИсточник: Motofichas",
-      "created_at": "2026-11-09T01:10:25.136Z"
-    },
-    {
-      "title": "Катар: Беццекки выиграл гонку, Маркес второй, титул не решён",
-      "url": "https://www.mcnews.com.au/2026-qatar-motogp-race/",
-      "post_ru": "🏁 <b>MotoGP, Катар: Беццекки выиграл, Маркес второй</b>\n\nВ воскресной гонке на Лусаиле <b>Марко Беццекки</b> (Aprilia) выиграл со старта с поула, не отдав лидерство ни на одном из 22 кругов.\n\n<b>Марк Маркес</b> (Ducati) шёл четвёртым, за три круга до конца обошёл Рауля Фернандеса и финишировал вторым, в 3 секундах от победителя. Третьим стал Фернандес, четвёртым Ай Огура, пятым Бастианини. <b>Хорхе Мартин</b>, несмотря на травму запястья, поднялся с 10-го места на старте на седьмое.\n\nБаньяя в гонке не участвовал: он выбыл ещё после падения в спринте.\n\n<b>Чемпионат:</b> Маркес 431 очко, Мартин 371, Беццекки 357. Отрыв Маркеса от Мартина — 60 очков, титул в Катаре не решился. Следующий этап — Португалия (22 ноября), финал сезона — Валенсия (27–29 ноября).\n\nИсточник: McNews, Crash.net",
-      "created_at": "2026-11-09T01:10:25.123Z"
-    },
-    {
-      "title": "Royal Enfield Himalayan 750: двухцилиндровый туристический эндуро от 7 390 €",
-      "url": "https://www.motociclismo.es/noticias/royal-enfield-presenta-nueva-himalayan-750-motor-bicilindrico-mas-tecnologia-7390-euros_335633_102.html",
-      "post_ru": "🏔 <b>Royal Enfield Himalayan 750 — новый «большой» Гималаец</b>\n\nПоказана на EICMA 2026. Мотор — рядный двухцилиндровый, <b>743 см³</b> с воздушно-масляным охлаждением, <b>63 Н·м</b> при 5 000 об/мин (90% тяги уже с 3 500).\n\nЭлектроника серьёзная для этого класса: 5 режимов езды, шестиосевой инерциальный блок, ABS и тяга-контроль с учётом наклона. Плюс круиз-контроль, регулируемое стекло, раздельные сиденья, колёса 19/17 дюймов, бескамерные шины.\n\n<b>Цены в Италии</b> (для Испании пока не объявлены):\n• литые диски — от 7 390 €\n• спицованные — 7 790 €\n• Antarctic Silver с кофрами GIVI — 9 290 €\n\nМощность в л. с. и вес в источнике не указаны.\n\nИсточник: Motociclismo",
-      "created_at": "2026-11-08T02:42:48.021Z"
-    },
-    {
-      "title": "DGT представила 108 практик безопасности для мотоциклистов, в том числе выделенные полосы",
-      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261022-segunda-conferencia-seguridad-moto/",
-      "post_ru": "🛡 <b>DGT: новое руководство по безопасности мотоциклистов</b>\n\nНа международной конференции в Сарагосе (21–22 октября) DGT, ассоциация ANESDOR и Всемирный банк представили обновлённое руководство: <b>108 лучших практик</b> из более чем 2300 документов 50 стран и <b>26 мер для мотоциклистов</b> по шести направлениям.\n\nЧто в нём обсуждают: выделенные и приоритетные полосы для мотоциклов в городах, отдельные зоны остановки на светофорах, новая разметка поворотов, подушки безопасности для мотоциклистов и отдельный раздел про курьеров и доставку.\n\n<b>Важно не перепутать:</b> это рекомендации, а не закон. Сроков и обязательности для Испании пока нет, а самая спорная мера — движение между рядами по образцу Франции — только в списке обсуждаемых.\n\nДиректор DGT Пере Наварро на конференции: в Испании ежегодно погибают около 500 мотоциклистов, а страна готова делиться опытом.\n\nИсточник: DGT",
-      "created_at": "2026-10-24T12:53:38.133Z"
     }
   ]
 }
