@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-13T08:00:00.083Z",
+  "generated_at": "2026-12-14T03:15:52.383Z",
   "events": [
-    {
-      "id": "3e6ea09255",
-      "title": "Mercat Clàssic i de Competició — Vic",
-      "date": "2026-12-12",
-      "end_date": null,
-      "city": "Vic",
-      "region": "Barcelona",
-      "zone": "Каталония",
-      "venue": "",
-      "url": "http://www.escuderiaosona.com/",
-      "image_url": null,
-      "short_ru": "Рынок классической и гоночной мототехники, запчастей и экипировки.",
-      "full_ru": "🏍 <b>Рынок классических и гоночных мотоциклов в Вике</b>\n\nРынок классической и гоночной техники: мотоциклы, редкие запчасти, экипировка, литература. Отличное место найти деталь для олдтаймера или просто поглазеть. Организатор — Escuderia Osona.\n\n📍 <b>Локация:</b> Vic (Barcelona)"
-    },
     {
       "id": "702a482826",
       "title": "Cross Country Comunidad de Madrid — Villanueva del Pardillo 2026",
@@ -42,76 +28,6 @@
       "image_url": "https://circuitodejerez.com/wp-content/uploads/2023/06/slide-ovni-.jpg",
       "short_ru": "Трек-день на трассе Circuito de Jerez - Angel Nieto.",
       "full_ru": "🏁 <b>Трек-день: Circuito de Jerez - Angel Nieto</b>\n\nОткрытые заезды (тандас) на трассе Circuito de Jerez - Angel Nieto: катаешься на своём мотоцикле по сессиям, группы по уровню. Нужна предварительная запись у организатора. Организатор — deportivas para motocicletas.\n\n📍 <b>Локация:</b> Circuito de Jerez - Angel Nieto, Jerez de la Frontera (Cádiz)"
-    },
-    {
-      "id": "af80ff42f1",
-      "title": "Velocidad Social Balear - Llucmajor diciembre 2026",
-      "date": "2026-12-12",
-      "end_date": null,
-      "city": "Llucmajor",
-      "region": "Illes Balears",
-      "zone": "Балеары",
-      "venue": "Circuit Mallorca Llucmajor",
-      "url": "https://fbmotos.org/nuevas-citas-para-el-campeonato-de-velocidad-social-balear-de-motociclismo-2026/",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Балеарских островов по любительским шоссейно-кольцевым гонкам.",
-      "full_ru": "🏍 <b>Любительские шоссейные гонки — Llucmajor</b>\n\nЭтап чемпионата Балеарских островов по любительским шоссейно-кольцевым гонкам — Circuit Mallorca Llucmajor. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Circuit Mallorca Llucmajor, Llucmajor (Illes Balears)"
-    },
-    {
-      "id": "f2af3fdf1c",
-      "title": "FCM Triangular de Trams Cronometrats — Can Taulé",
-      "date": "2026-12-12",
-      "end_date": null,
-      "city": "Навас, Барселона",
-      "region": "",
-      "zone": "Каталония",
-      "venue": "Àrea Motor de Can Taulé, Навас (Барселона)",
-      "url": "https://fcm.cat/competicio/calendari-general/",
-      "image_url": null,
-      "short_ru": "12 декабря 2026 на моторной площадке Can Taulé (Навас, Барселона) пройдёт Triangular de Trams Cronometrats — эндуро с хронометрируемыми отрезками по календарю федерации Каталонии. Организатор — Moto Club Can Taulé.",
-      "full_ru": "🏍 <b>FCM Triangular de Trams Cronometrats — Can Taulé</b>\n\n12 декабря 2026 на моторной площадке Can Taulé (Навас, Барселона) пройдёт Triangular de Trams Cronometrats — эндуро с хронометрируемыми отрезками по календарю федерации Каталонии. Организатор — Moto Club Can Taulé.\n\n📍 <b>Локация:</b> Àrea Motor de Can Taulé, Навас (Барселона)\n\nИсточник: Федерация мотоциклизма Каталонии (FCM)"
-    },
-    {
-      "id": "7c96fc5637",
-      "title": "Papanoelada Motera Fraga 2026",
-      "date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "city": "Fraga",
-      "region": "",
-      "zone": "Другие регионы",
-      "venue": "Фрага (Уэска)",
-      "url": "https://www.eventomotor.com/evento/papanoelada-motera-fraga-2026-12-12",
-      "image_url": null,
-      "short_ru": "Мотопапаноэлада входит в рождественскую программу мэрии Фраги.",
-      "full_ru": "🏍 <b>Papanoelada Motera Fraga 2026</b>\n\nМотопапаноэлада входит в рождественскую программу мэрии Фраги. Время и место сбора в источнике не указаны.\n\n📍 <b>Локация:</b> Фрага (Уэска)\n\nИсточник: EventoMotor (Ayuntamiento de Fraga)"
-    },
-    {
-      "id": "5d6b5a9eeb",
-      "title": "Papanoelada Motera de Santa Coloma de Gramenet 2026",
-      "date": "2026-12-12",
-      "end_date": null,
-      "city": "Santa Coloma de Gramenet",
-      "region": "",
-      "zone": "Другие регионы",
-      "venue": "Parque Euros, напротив отеля Ibis",
-      "url": "https://motoruta.es/eventos-moteros/6a-papanoelada-motera-de-santa-coloma-de-gramenet-2026",
-      "image_url": null,
-      "short_ru": "Благотворительный выезд Санта-Клаусов под Барселоной",
-      "full_ru": "🏍 <b>Papanoelada Motera de Santa Coloma de Gramenet 2026</b>\n\nСуббота 12 декабря, старт в 17:00. Взять новую игрушку (не военную), средства гигиены или корм для приютов. Регистрация по WhatsApp у организатора (Bikers Solidarios de Santako).\n\n📍 <b>Локация:</b> Parque Euros, напротив отеля Ibis\n\nИсточник: MotoRuta"
-    },
-    {
-      "id": "2583ab42f8",
-      "title": "Papanoelada Motera de León 2026",
-      "date": "2026-12-12",
-      "end_date": null,
-      "city": "León",
-      "region": "",
-      "zone": "Кастилия-и-Леон",
-      "venue": "Парковка у Estadio Reino de León",
-      "url": "https://ahoraleon.com/papanoelada-motera-leon-2026/",
-      "image_url": null,
-      "short_ru": "Мотопарад Санта-Клаусов в Леоне",
-      "full_ru": "🏍 <b>Papanoelada Motera de León 2026</b>\n\nСбор в 16:30, старт в 18:15. Праздник в павильоне La Torre, вход 5 €. Сбор идёт ассоциации редких заболеваний.\n\n📍 <b>Локация:</b> Парковка у Estadio Reino de León\n\nИсточник: Ahora León"
     },
     {
       "id": "90057a3adb",
@@ -364,6 +280,20 @@
       "image_url": null,
       "short_ru": "Новогодний мотовыезд в Альмерии",
       "full_ru": "🏍 <b>V Papanoelada Motera Roquetas de Mar 2026</b>\n\nВыезд мотоциклистов в костюмах Санты 20 декабря. Время и взнос в источнике не указаны.\n\n📍 <b>Локация:</b> Oficina de Turismo, Urbanización de Roquetas de Mar\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "0ab1a70da3",
+      "title": "Moto Papanoelada San Vicente del Raspeig 2026",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "San Vicente del Raspeig",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Centro Comercial Almazara, calle Huerta 11, Сан-Висенте-дель-Распеч (Аликанте)",
+      "url": "https://www.comunitatvalenciana.com/es/alacant-alicante/sant-vicent-del-raspeig-san-vicente-del-raspeig/eventos/moto-papanoelada-san-vicente-del-raspeig",
+      "image_url": null,
+      "short_ru": "Рождественский мотовыезд со сбором игрушек для детей, старт в 10:30.",
+      "full_ru": "🏍 <b>Moto Papanoelada San Vicente del Raspeig 2026</b>\n\nБлаготворительный мотовыезд в рамках Moto Papanoeladas провинции Аликанте (18, 19, 20 декабря и 6 января): мотоциклисты собирают игрушки для детей. Старт в 10:30. Организаторы зовут приезжать в рождественских костюмах и украшать мотоциклы. Участие бесплатное.\n\n📍 <b>Локация:</b> Centro Comercial Almazara, calle Huerta 11, Сан-Висенте-дель-Распеч (Аликанте)\n\nИсточник: Comunitat Valenciana (turismo)"
     },
     {
       "id": "6eb69d0a55",
@@ -716,6 +646,20 @@
       "full_ru": "🏍 <b>Tandas Bike Promotion Fuente Álamo — март 2027</b>\n\n12–14 марта 2027 Bike Promotion проводит трек-дни на новой для себя трассе в Фуэнте-Аламо (регион Мурсия), в часе-полутора езды от Аликанте. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. \n\n📍 <b>Локация:</b> Circuito de Fuente Álamo (Мурсия)"
     },
     {
+      "id": "1e40e28d94",
+      "title": "Sundby Racing Cartagena Trackdays — март 2027",
+      "date": "2027-03-20",
+      "end_date": "2027-03-23",
+      "city": "Cartagena",
+      "region": "",
+      "zone": "Мурсия",
+      "venue": "Circuito de Cartagena, Картахена (Мурсия)",
+      "url": "https://www.eventomotor.com/evento/sundby-racing-cartagena-2027-03-20",
+      "image_url": null,
+      "short_ru": "Трекдеи Sundby Racing на трассе Картахены, 20–23 марта.",
+      "full_ru": "🏍 <b>Sundby Racing Cartagena Trackdays — март 2027</b>\n\nЧетыре дня заездов (tandas) от Sundby Racing на трассе Картахены. Цены и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Circuito de Cartagena, Картахена (Мурсия)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "37e5818829",
       "title": "Tandas Bike Promotion Valencia — Semana Santa 2027",
       "date": "2027-03-22",
@@ -800,6 +744,20 @@
       "full_ru": "🏍 <b>XLVI Concentración Nacional Colònia de Sant Jordi 2027</b>\n\nНациональная мотоконцентрация 15–18 апреля.\n\n📍 <b>Локация:</b> Colònia de Sant Jordi, Майорка\n\nИсточник: EventoMotor"
     },
     {
+      "id": "ab74ac24e8",
+      "title": "Moto Madness 2027",
+      "date": "2027-04-29",
+      "end_date": "2027-05-02",
+      "city": "Manzanera",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Camping Sierra de Javalambre, Мансанера (Теруэль)",
+      "url": "https://www.eventomotor.com/evento/moto-madness-manzanera-2027-04-29",
+      "image_url": null,
+      "short_ru": "Четыре дня мотомаршрутов по Сьерра-де-Хаваламбре.",
+      "full_ru": "🏍 <b>Moto Madness 2027</b>\n\nМотомаршруты с базой в кемпинге Sierra de Javalambre, с 29 апреля по 2 мая. От Валенсии и Кастельона около двух часов езды. Цены и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Camping Sierra de Javalambre, Мансанера (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "ddbd9660d1",
       "title": "XXX Concentración de Motos Valadouro 2027",
       "date": "2027-04-30",
@@ -812,6 +770,20 @@
       "image_url": null,
       "short_ru": "30-й слёт в Галисии",
       "full_ru": "🏍 <b>XXX Concentración de Motos Valadouro 2027</b>\n\nМотоконцентрация 30 апреля – 2 мая.\n\n📍 <b>Локация:</b> Ferreira do Valadouro, Луго\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "a590e05a21",
+      "title": "XXII Ruta de los Penitentes 2027",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "city": "Panticosa",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Baños de Panticosa, Пантикоса (Уэска)",
+      "url": "https://www.eventomotor.com/evento/xxii-ruta-penitentes-2027-04-30",
+      "image_url": null,
+      "short_ru": "22-й мототуристический сбор в Пиренеях, 30 апреля – 2 мая.",
+      "full_ru": "🏍 <b>XXII Ruta de los Penitentes 2027</b>\n\nДвадцать второй мототуристический сбор в Пиренеях с базой в Baños de Panticosa. Цены и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Baños de Panticosa, Пантикоса (Уэска)\n\nИсточник: EventoMotor"
     },
     {
       "id": "61d1a08484",
@@ -898,6 +870,20 @@
       "full_ru": "🏍 <b>Copa de España de Todo Terreno Clásico — Sant Mateu 2027</b>\n\nДвухдневный этап кубка Испании по классическому офф-роуду, 6–7 ноября.\n\n📍 <b>Локация:</b> Sant Mateu, Кастельон\n\nИсточник: FMCV"
     },
     {
+      "id": "af8ec0546a",
+      "title": "Campeonato de España de Trial — La Bisbal 2027",
+      "date": "2027-11-06",
+      "end_date": null,
+      "city": "La Bisbal",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "La Bisbal, Жирона",
+      "url": "https://fcm.cat/competicio/calendari-general/",
+      "image_url": null,
+      "short_ru": "Этап чемпионата Испании по триалу (дата ждёт подтверждения).",
+      "full_ru": "🏍 <b>Campeonato de España de Trial — La Bisbal 2027</b>\n\nЭтап чемпионата Испании по триалу 6 ноября. В календаре федерации дата помечена как ожидающая подтверждения.\n\n📍 <b>Локация:</b> La Bisbal, Жирона\n\nИсточник: Федерация мотоспорта Каталонии"
+    },
+    {
       "id": "b5b6ce875b",
       "title": "MotoGP — Гран-при Валенсии 2027",
       "date": "2027-11-26",
@@ -913,6 +899,42 @@
     }
   ],
   "news": [
+    {
+      "title": "Хорхе Виегас переизбран президентом FIM до 2030 года",
+      "url": "https://www.motociclismo.es/noticias/jorge-viegas-seguira-frente-fim-hasta-2030-reelegido-con-97-votos_337405_102.html",
+      "post_ru": "🗳 <b>Хорхе Виегас переизбран президентом FIM до 2030 года</b>\n\nГенассамблея Международной федерации мотоспорта прошла 4 декабря в Малаге. Португалец Хорхе Виегас получил 97% голосов 103 национальных федераций и остаётся президентом на третий срок подряд, на 2027–2030 годы. Впервые он возглавил FIM в 2018 году.\n\nПо данным федерации, за эти годы её бюджет почти удвоился, появились новая штаб-квартира, музей гоночных мотоциклов и Зал славы. Новая цель Виегаса: сделать мотоспорт одним из самых популярных видов спорта в мире.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-14T03:11:58.431Z"
+    },
+    {
+      "title": "Moto Morini Camel и Coguaro: когда новинки приедут в Испанию",
+      "url": "https://soymotero.net/noticia/moto-morini-recupera-dos-nombres-miticos-de-su-historia-y-ya-sabemos-cuando-llegaran-a-espana/",
+      "post_ru": "🏍 <b>Moto Morini Camel и Coguaro: когда новинки приедут в Испанию</b>\n\nMoto Morini, которой в 2027 году исполняется 90 лет, вернула два исторических имени. Camel это эндуро-турист с двухцилиндровым мотором 670 см³ на 82 л. с. и 70 Нм и 21-дюймовым передним колесом. Coguaro попроще: одноцилиндровый 292 см³ на 34 л. с., тоже с 21-дюймовым колесом, для города и лёгкого бездорожья.\n\nСроки для Испании: Corsaro GT, Corsaro Naked, Corsaro Sport, Kanguro и Kanguro Rally во втором полугодии 2027 года, Camel в конце 2027-го. Цен пока нет, про сроки Coguaro марка не сообщила.\n\nИсточник: SoyMotero",
+      "created_at": "2026-12-14T03:11:58.431Z"
+    },
+    {
+      "title": "MotoGP впервые массово опробовал радиосвязь с гонщиками",
+      "url": "https://soymotero.net/competicion/las-radios-ya-estan-funcionando-en-motogp/",
+      "post_ru": "📻 <b>MotoGP впервые массово опробовал радиосвязь с гонщиками</b>\n\nНа тестах в Валенсии команды MotoGP по-настоящему проверили двустороннюю радиосвязь: гонщик слышит боксы и может ответить. Это шаг дальше привычных сообщений на приборную панель. Часть переговоров даже показали в телетрансляции.\n\nAprilia сообщила Беццекки, что он выиграл десятую в последнем секторе, KTM подсказала Алексу Маркесу выбрать чистую сторону трассы на тренировке старта, а Зарко пожелали «насладиться кругом». Новичку Давиду Алонсо Санти Эрнандес передал «Добро пожаловать в джунгли»; гонщик признался, что засмеялся прямо в повороте, но связь работала чётко.\n\nРадио может пригодиться в гонках со сменой мотоцикла и в дождь, а в будущем и для безопасности. Открытый вопрос: будут ли в эфир выдавать переговоры соперников.\n\nИсточник: SoyMotero",
+      "created_at": "2026-12-14T03:11:58.431Z"
+    },
+    {
+      "title": "Испания: 26 мировых титулов в мотоспорте за 2026 год, рекорд",
+      "url": "https://soymotero.net/competicion/el-rey-felipe-vi-recibe-a-diez-campeones-mundiales/",
+      "post_ru": "🏆 <b>Испания: 26 мировых титулов в мотоспорте за 2026 год, рекорд</b>\n\nКороль Фелипе VI принял в Сарсуэле десять испанских гонщиков, взявших в 2026 году чемпионские титулы или кубки мира. Среди них Марк Маркес, завершивший карьеру с десятью мировыми титулами, чемпион Moto3 Максимо Мартинес Килес и чемпионка мира по триалу среди женщин Берта Абельян.\n\nПо данным федерации RFME, у испанского мотоспорта в этом сезоне 26 мировых и 7 европейских титулов, 80 итоговых подиумов чемпионатов и больше 300 подиумов на этапах. Это исторический рекорд, и уже восьмой год подряд Испания первая в мире по числу титулов.\n\nИсточник: SoyMotero",
+      "created_at": "2026-12-14T03:11:58.431Z"
+    },
+    {
+      "title": "Kawasaki KLE500 SE Smartride: механическое автосцепление без электроники",
+      "url": "https://soymotero.net/noticia/kawasaki-kle500-2027-smartride-lanzamiento/",
+      "post_ru": "⚙️ <b>Kawasaki KLE500 SE Smartride: механическое автосцепление без электроники</b>\n\nKawasaki показала свой вариант автоматического сцепления. Система Smartride появится на KLE500 2027 года: внутри обычного пакета сцепления стоит компактная центробежная муфта. На холостых она разомкнута, так что можно стоять на передаче, не держа рычаг, а при росте оборотов муфта сама замыкается и мотоцикл трогается.\n\nВ движении всё как обычно: передачи переключаются рычагом сцепления и педалью. Электроники нет вообще. Узел всего примерно на 1 см шире и на 0,5 см больше в диаметре обычного, прибавка веса около 1 кг.\n\nПока Kawasaki подтвердила запуск только в Северной Америке: KLE500 стоит от 6 599 $, версия SE 7 499 $, SE Smartride ABS 7 999 $. Появление в Испании ожидается, но цен и сроков пока нет.\n\nИсточник: SoyMotero",
+      "created_at": "2026-12-14T03:11:58.431Z"
+    },
+    {
+      "title": "Тормозные колодки: когда менять и как не испортить новые",
+      "url": "https://www.motociclismo.es/noticias/cambio-pastillas-freno-moto-cuando-llega-momento-hacerlo-gtfl_337445_102.html",
+      "post_ru": "🛠 <b>Тормозные колодки: когда менять и как не испортить новые</b>\n\nКолодки пора менять, когда фрикционный слой истёрся до минимума: обычно это 1,5–2 мм, точную цифру даёт производитель. Признаки: падает уровень жидкости в бачке и растёт тормозной путь. Если слышен металлический скрежет, накладка кончилась и основа уже трёт диск.\n\nВибрация в рычаге или педали часто говорит о неровном диске, а «ватный» тормоз о воздухе или влаге в системе. В этих случаях одной заменой колодок не обойтись, нужна проверка всего тормоза.\n\nПри замене стоит проверить толщину дисков, почистить суппорты, посмотреть уровень и состояние жидкости и затянуть крепёж с моментом из мануала. Колодки меняют парой в суппорте, а при двух передних дисках сразу в обоих суппортах.\n\nПервые 100–200 км новые колодки притираются: тормозить плавно и без резких остановок, иначе поверхность может остекленеть.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-14T03:11:58.424Z"
+    },
     {
       "title": "Банкротство LiveWire: Harley-Davidson выкупает электрическую «дочку»",
       "url": "https://soymotero.net/noticia/harley-davidson-al-rescate-de-livewire-su-filial-electrica-se-declara-en-bancarrota/",
@@ -1116,42 +1138,6 @@
       "url": "https://www.visordown.com/news/yamaha-offers-glimpse-future-plans-a2-tenere-4-concept",
       "post_ru": "🏍 <b>Yamaha Ténéré 4 Concept — «младший брат» Ténéré 700</b>\n\nНа EICMA Yamaha показала концепт младшей Ténéré: новый одноцилиндровый мотор с жидкостным охлаждением, подвеска KYB, колёса 21/18 дюймов со спицами, шины Michelin Anakee Wild и титановый выхлоп Akrapovič. Байк нацелен на владельцев прав A2.\n\nОбъём мотора, цену и дату начала продаж Yamaha не называет: это «проект в разработке». Глава Yamaha Motor Europe Оливье Превост сказал, что серийная версия готовится.\n\nИсточник: Visordown, Rider Magazine",
       "created_at": "2026-11-09T01:10:25.136Z"
-    },
-    {
-      "title": "Zero Project Ventura: электрический супермото на 130 км/ч для прав A1 до 8 000 €",
-      "url": "https://www.motor16.com/las-ultimas-noticias/zero-project-ventura-supermotard-electrica/",
-      "post_ru": "⚡ <b>Zero Project Ventura</b>\n\nНа EICMA показали электрический супермото: пиковая мощность больше 20 кВт (около 27 л. с.), максимальная скорость 130 км/ч (105 км/ч в длительном режиме), заявленный запас хода 150 км. Ездить можно с правами A1 или B при стаже больше трёх лет.\n\nЦена — «меньше 8 000 €», продажи у дилеров обещают летом 2027. Это целевые цифры производителя, окончательной омологации ещё нет.\n\nИсточник: Motor16",
-      "created_at": "2026-11-13T14:09:15.639Z"
-    },
-    {
-      "title": "Рынок мотоциклов в Европе: 35,1 млрд € и почти полмиллиона рабочих мест",
-      "url": "https://soymotero.net/noticia/la-moto-un-negocio-que-mueve-35-100-millones-de-euros-en-europa-y-sostiene-casi-medio-millon-de-empleos/",
-      "post_ru": "📊 <b>Сколько стоит мотоциклетный сектор Европы</b>\n\nИсследование Oxford Economics, которое показали на EICMA: сектор мотоциклов приносит в Европе около <b>35,1 млрд €</b> и обеспечивает почти полмиллиона рабочих мест. На Испанию приходится около 7%. Отдельно в исследовании отмечены проблемы европейских производителей.\n\nИсточник: Soymotero",
-      "created_at": "2026-11-14T13:28:03.752Z"
-    },
-    {
-      "title": "Новая разметка из пяти квадратов на обочине: что она значит",
-      "url": "https://www.motociclismo.es/noticias/la-nueva-senal-que-ya-aparece-en-las-carreteras-y-cuyo-significado-muchos-conductores-desconocen_336029_102.html",
-      "post_ru": "🛣 <b>Пять белых квадратов на обочине</b>\n\nНа второстепенных дорогах, пока в тестовом режиме, появилась новая разметка: пять белых квадратов в виде буквы X на самой обочине. Заметили её на дороге рядом с Сьюдад-Реалем: она повторяется на нескольких километрах горного перевала с плохой видимостью.\n\nПо словам сотрудника Guardia Civil, разметка нужна, чтобы водители не путали обочину с полосой движения. Не путайте с обычной разметкой из пяти квадратов внутри полосы, которая предупреждает об опасном месте (круговое движение, перекрёсток).\n\nКто её вводит и будет ли она применяться шире, в источнике не сказано; для мотоциклистов отдельных правил нет.\n\nИсточник: Motociclismo",
-      "created_at": "2026-11-14T13:28:03.752Z"
-    },
-    {
-      "title": "Suzuki вернётся в World Supersport в 2027 на GSX-R750",
-      "url": "https://soymotero.net/competicion/suzuki-vuelve-al-mundial-de-supersport-pero-no-con-una-moto-nueva-sino-con-una-gsx-r750-adaptada/",
-      "post_ru": "🏍 <b>Suzuki возвращается в Supersport</b>\n\nВ 2027 году в чемпионате мира World Supersport выступит частная команда <b>Motozoo Racing</b> на доработанном Suzuki GSX-R750. Пилот — Маттиа Казадеи (№ 40). Новую модель Suzuki для этого не делала: байк подгоняют под регламент «Next Generation», электронный газ поставят на базе системы, которую уже использовали в MotoAmerica.\n\nSuzuki не участвовала в Supersport больше десяти лет. GSX-R750 по-прежнему продаётся в ряде стран, например в США, поэтому регламент позволяет её заявить.\n\nИсточник: Soymotero",
-      "created_at": "2026-11-14T13:28:03.752Z"
-    },
-    {
-      "title": "Мурсия: DGT закупает камеры на автовиа A-30, но это не радары",
-      "url": "https://www.motor16.com/las-ultimas-noticias/camaras-vigilancia-dgt-murcia/",
-      "post_ru": "📷 <b>Новые камеры DGT в Мурсии</b>\n\nDGT объявила тендер на <b>664 000 €</b>: на автовиа A-30 в северо-западной дуге Мурсии (км 120 у развязки с MU-32 и км 133 у выезда на RM-B37 в сторону A-7) поставят две поворотные камеры, два считывателя номеров, два информационных табло и оборудование для сбора данных о трафике.\n\nКамеры нужны, чтобы быстро реагировать на пробки и аварии, а считыватели номеров — для контроля грузовиков и временных ограничений. Издание подчёркивает, что <b>это не радары скорости</b> и штрафы они автоматически не выписывают.\n\nЗаявки принимают до 23 ноября, после этого у подрядчика 8 месяцев на работы, то есть раньше лета 2027 года ничего не заработает.\n\nИсточник: Motor16",
-      "created_at": "2026-11-14T13:28:03.752Z"
-    },
-    {
-      "title": "MotoGP: Португалия 20–22 ноября — Маркес может стать чемпионом",
-      "url": "https://portal.autodromodoalgarve.com/hc/en-gb/articles/38812150474653-Portuguese-MotoGP-Grand-Prix-at-Portim%C3%A3o",
-      "post_ru": "🏁 <b>MotoGP: предпоследний этап — Португалия</b>\n\nГран-при Португалии пройдёт на трассе Алгарве в Портимане <b>с 20 по 22 ноября</b> (спринт в субботу, гонка в воскресенье). Этап перенесли с 15 ноября, чтобы освободить место для Катара.\n\nПеред ним Марк Маркес возглавляет чемпионат с 431 очком, Мартин — 371, Беццекки — 357. Отрыв в 60 очков означает, что титул может решиться уже в Португалии, если Мартин потеряет очки. Финал сезона — Гран-при Валенсии 27–29 ноября.\n\nИсточник: Autódromo Internacional do Algarve, McNews",
-      "created_at": "2026-11-14T13:28:03.746Z"
     }
   ]
 }
