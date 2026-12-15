@@ -1,76 +1,6 @@
 {
-  "generated_at": "2026-12-14T17:59:47.631Z",
+  "generated_at": "2026-12-15T08:00:00.844Z",
   "events": [
-    {
-      "id": "702a482826",
-      "title": "Cross Country Comunidad de Madrid — Villanueva del Pardillo 2026",
-      "date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "city": "Villanueva del Pardillo",
-      "region": "Madrid",
-      "zone": "Мадрид",
-      "venue": "",
-      "url": "https://fedemadrid.com/noticias/definido-el-calendario-del-cross-country-2026-tras-los-aplazamientos/",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Мадрида по кросс-кантри.",
-      "full_ru": "🏍 <b>Кросс-кантри — Villanueva del Pardillo</b>\n\nЭтап чемпионата Мадрида по кросс-кантри. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Villanueva del Pardillo (Madrid)"
-    },
-    {
-      "id": "39209cca21",
-      "title": "Tandas deportivas para motocicletas Jerez 2026",
-      "date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "city": "Jerez de la Frontera",
-      "region": "Cádiz",
-      "zone": "Андалусия",
-      "venue": "Circuito de Jerez - Angel Nieto",
-      "url": "https://circuitodejerez.com/",
-      "image_url": "https://circuitodejerez.com/wp-content/uploads/2023/06/slide-ovni-.jpg",
-      "short_ru": "Трек-день на трассе Circuito de Jerez - Angel Nieto.",
-      "full_ru": "🏁 <b>Трек-день: Circuito de Jerez - Angel Nieto</b>\n\nОткрытые заезды (тандас) на трассе Circuito de Jerez - Angel Nieto: катаешься на своём мотоцикле по сессиям, группы по уровню. Нужна предварительная запись у организатора. Организатор — deportivas para motocicletas.\n\n📍 <b>Локация:</b> Circuito de Jerez - Angel Nieto, Jerez de la Frontera (Cádiz)"
-    },
-    {
-      "id": "90057a3adb",
-      "title": "Tandas libres --- JMR RACING EVENTS",
-      "date": "2026-12-13",
-      "end_date": null,
-      "city": "Circuit Ricardo Tormo, Честе",
-      "region": "Валенсия",
-      "zone": "Комунидад Валенсиана",
-      "venue": "",
-      "url": "",
-      "image_url": null,
-      "short_ru": "13.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- JMR RACING EVENTS\". Событие связано с активным участием на мотоциклах и включено в документ только как кал",
-      "full_ru": "🏍 <b>Tandas libres --- JMR RACING EVENTS</b>\n\n13.12.2026 в локации Circuit Ricardo Tormo, Честе (Валенсия) запланировано \"Tandas libres --- JMR RACING EVENTS\". Событие связано с активным участием на мотоциклах и включено в документ только как календарная новость для Telegram.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
-    },
-    {
-      "id": "4778f798e1",
-      "title": "Cross Country Castilla-La Mancha Albacete 2026",
-      "date": "2026-12-13",
-      "end_date": null,
-      "city": "Albacete",
-      "region": "Albacete",
-      "zone": "Кастилия-Ла-Манча",
-      "venue": "",
-      "url": "https://fcmm.net/wp-content/uploads/2026/02/2026-CALENDARIO-XC_ver-31enero.pdf",
-      "image_url": null,
-      "short_ru": "Этап чемпионата Кастилии-Ла-Манчи по кросс-кантри.",
-      "full_ru": "🏍 <b>Кросс-кантри — Albacete</b>\n\nЭтап чемпионата Кастилии-Ла-Манчи по кросс-кантри. Вход для зрителей обычно свободный — хороший повод посмотреть на гонку вживую.\n\n📍 <b>Локация:</b> Albacete (Albacete)"
-    },
-    {
-      "id": "b8bb4c537c",
-      "title": "Enduret de Torrelles de Llobregat",
-      "date": "2026-12-13",
-      "end_date": null,
-      "city": "Торрельес-де-Льобрегат, Барселона",
-      "region": "",
-      "zone": "Каталония",
-      "venue": "Торрельес-де-Льобрегат (Барселона)",
-      "url": "https://fcm.cat/competicio/calendari-general/",
-      "image_url": null,
-      "short_ru": "13 декабря 2026 в Торрельес-де-Льобрегат (провинция Барселона) пройдёт Enduret — эндуро-соревнование территориального календаря федерации Каталонии. Организатор — Moto Club Torrelles de Llobregat.",
-      "full_ru": "🏍 <b>Enduret de Torrelles de Llobregat</b>\n\n13 декабря 2026 в Торрельес-де-Льобрегат (провинция Барселона) пройдёт Enduret — эндуро-соревнование территориального календаря федерации Каталонии. Организатор — Moto Club Torrelles de Llobregat.\n\n📍 <b>Локация:</b> Торрельес-де-Льобрегат (Барселона)\n\nИсточник: Федерация мотоциклизма Каталонии (FCM)"
-    },
     {
       "id": "dc91a73233",
       "title": "Concentración Pre-Pingüinos 2026",
@@ -84,20 +14,6 @@
       "image_url": null,
       "short_ru": "Зимний мотослёт Pre-Pingüinos в Бургосе, 13–14 декабря.",
       "full_ru": "🏍 <b>Pre-Pingüinos в Бургосе</b>\n\n13–14 декабря 2026 года в Бургосе пройдёт зимний мотослёт Pre-Pingüinos. Точное место, программа и цена участия в источнике не указаны.\n\n📍 <b>Локация:</b> Burgos\n\nИсточник: EventoMotor"
-    },
-    {
-      "id": "7260fb5db1",
-      "title": "I Papanoelada de Palomares del Río 2026",
-      "date": "2026-12-13",
-      "end_date": null,
-      "city": "Palomares del Río",
-      "region": "Севилья",
-      "zone": "Андалусия",
-      "venue": "Parque Bulevar, C/ Islar",
-      "url": "https://www.eventomotor.com/evento/i-papanoelada-palomares-rio-2026-12-13",
-      "image_url": null,
-      "short_ru": "Первая мото-«Папаноэлада» в Паломарес-дель-Рио (Севилья), 13 декабря.",
-      "full_ru": "🏍 <b>I Papanoelada в Паломарес-дель-Рио</b>\n\n13 декабря 2026 года в Паломарес-дель-Рио под Севильей пройдёт первая мото-«Папаноэлада». Время и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Parque Bulevar, C/ Islar, Palomares del Río (Севилья)\n\nИсточник: EventoMotor"
     },
     {
       "id": "5478e038d2",
@@ -1088,12 +1004,6 @@
       "created_at": "2026-12-14T17:59:47.515Z"
     },
     {
-      "title": "Чествование Маркеса перенесли на Гран-при Каталонии 2027",
-      "url": "https://es.motorsport.com/motogp/news/homenaje-marquez-aplaza-2027-tras-desbordar-previsiones-sera-gran-premio-catalunya/10881864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=es",
-      "post_ru": "🎉 <b>Чествование Маркеса перенесли на Гран-при Каталонии 2027</b>\n\nВечер на трассе в Барселоне отменили: в виртуальную очередь встали больше 50 000 человек, а мест было 10 000.\n\nНовая дата: уик-энд 11–13 июня 2027. Выданные приглашения аннулированы.\n\nИсточник: Motorsport.com",
-      "created_at": "2026-12-14T17:59:47.515Z"
-    },
-    {
       "title": "Moto Morini Rumble: боббер A2 за 4 390 €",
       "url": "https://www.motor16.com/las-ultimas-noticias/moto-morini-rumble-bobber-349-cc/",
       "post_ru": "🖤 <b>Moto Morini Rumble: боббер A2 за 4 390 €</b>\n\nV-twin 349 см³, 33 л. с., ременный привод, колёса 16 дюймов.\n\nЦена для Италии без налогов. Когда приедет в Испанию, пока неизвестно.\n\nИсточник: Motor16",
@@ -1160,18 +1070,6 @@
       "created_at": "2026-12-14T17:59:47.515Z"
     },
     {
-      "title": "Google Maps тестирует мотоциклетный режим в Android Auto",
-      "url": "https://www.motorpasionmoto.com/rutas/oficial-google-maps-llega-a-motos-permitira-a-motos-hacer-rutas-especificas-android-auto",
-      "post_ru": "🗺 <b>Google Maps тестирует мотоциклетный режим в Android Auto</b>\n\nРядом со временем прибытия появляется значок мотоцикла. Если включить, навигатор строит маршрут уже не как для машины: например, может вести по более узким улицам.\n\nФункция пока тестовая и видна не всем.\n\nИсточник: Motorpasión Moto",
-      "created_at": "2026-12-14T17:59:47.515Z"
-    },
-    {
-      "title": "Рауль Фернандес заменит Марка Маркеса в Ducati",
-      "url": "https://es.motorsport.com/motogp/news/raul-fernandez-sustituto-marquez-ducati-2027-motogp/10882743/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=es",
-      "post_ru": "🏁 <b>Рауль Фернандес заменит Марка Маркеса в Ducati</b>\n\nПо данным Motorsport.com, Ducati договорилась с Trackhouse-Aprilia об освобождении испанца. Его напарником в заводской команде будет Педро Акоста, контракт на два сезона.\n\nОфициальное объявление ждут в ближайшие дни.\n\nИсточник: Motorsport.com",
-      "created_at": "2026-12-14T17:59:47.513Z"
-    },
-    {
       "title": "KTM Europe Adventure Rally 2027 пройдёт в Албании",
       "url": "https://soymotero.net/rutas/ktm-europe-adventure-rally-2027-primeros-detalles/",
       "post_ru": "🗺 <b>KTM Europe Adventure Rally 2027: Албания</b>\n\nПосле Португалии, Румынии и Италии ралли едет на Балканы. Три дня из базового лагеря, каждый день новый кольцевой маршрут: горы, гравий, побережье. Уровни сложности: синий, красный, чёрный.\n\nУчаствуют владельцы KTM Adventure. Регистрация откроется 23 февраля 2027 в 13:00.\n\nИсточник: SoyMotero",
@@ -1236,6 +1134,24 @@
       "url": "https://www.motociclismo.es/noticias/cambio-pastillas-freno-moto-cuando-llega-momento-hacerlo-gtfl_337445_102.html",
       "post_ru": "🛠 <b>Тормозные колодки: когда менять и как не испортить новые</b>\n\nКолодки пора менять, когда фрикционный слой истёрся до минимума: обычно это 1,5–2 мм, точную цифру даёт производитель. Признаки: падает уровень жидкости в бачке и растёт тормозной путь. Если слышен металлический скрежет, накладка кончилась и основа уже трёт диск.\n\nВибрация в рычаге или педали часто говорит о неровном диске, а «ватный» тормоз о воздухе или влаге в системе. В этих случаях одной заменой колодок не обойтись, нужна проверка всего тормоза.\n\nПри замене стоит проверить толщину дисков, почистить суппорты, посмотреть уровень и состояние жидкости и затянуть крепёж с моментом из мануала. Колодки меняют парой в суппорте, а при двух передних дисках сразу в обоих суппортах.\n\nПервые 100–200 км новые колодки притираются: тормозить плавно и без резких остановок, иначе поверхность может остекленеть.\n\nИсточник: Motociclismo",
       "created_at": "2026-12-14T03:11:58.424Z"
+    },
+    {
+      "title": "Банкротство LiveWire: Harley-Davidson выкупает электрическую «дочку»",
+      "url": "https://soymotero.net/noticia/harley-davidson-al-rescate-de-livewire-su-filial-electrica-se-declara-en-bancarrota/",
+      "post_ru": "⚡ <b>Банкротство LiveWire: Harley-Davidson выкупает электрическую «дочку»</b>\n\nLiveWire, электрическая марка, выросшая из Harley-Davidson, 9 декабря 2026 подала на защиту по главе 11 американского закона о банкротстве в суд Северного округа Техаса. Цель: судебная продажа активов в пользу кредиторов.\n\nHarley-Davidson, которой принадлежит около 89 % LiveWire, сама выступает первым претендентом на покупку и пытается обеспечить сервис для уже проданных мотоциклов. Заявка охватывает LiveWire Group и несколько филиалов.\n\nИсточник: Soymotero",
+      "created_at": "2026-12-13T04:17:57.841Z"
+    },
+    {
+      "title": "Norton Manx: нейкед V4 на 209 л. с., цена от 22 500 €",
+      "url": "https://soymotero.net/noticia/norton-manx-la-supernaked-v4-de-209-cv-que-quiere-poner-en-aprietos-a-ducati-y-aprilia/",
+      "post_ru": "🏍 <b>Norton Manx: нейкед V4 на 209 л. с., цена от 22 500 €</b>\n\nNorton расширяет новую спортивную линейку: Manx это «голая» версия суперспорта Manx R, с менее радикальной посадкой. Мотор тот же: V4 72° объёмом 1 200 см³, 209 л. с. при 11 500 об/мин и 130 Н·м при 9 000 об/мин, степень сжатия 14:1.\n\nДля британского рынка объявлены три комплектации, цены в пересчёте от примерно 22 500 € до 35 700 € за версию Signature. Это до 10 800 € дешевле аналогичных версий Manx R.\n\nИсточник: Soymotero (по MCN)",
+      "created_at": "2026-12-13T04:17:57.841Z"
+    },
+    {
+      "title": "Тесты WorldSBK в Валенсии, день 2: Бальдассарри быстрейший, Лекуона вторым",
+      "url": "https://soymotero.net/competicion/mundial-de-superbike/test-superbike-valencia-2026-dia-2-baldassarri-cierra-el-ano-como-el-mas-rapido-con-lecuona-segundo/",
+      "post_ru": "🏁 <b>Тесты WorldSBK в Валенсии, день 2: Бальдассарри быстрейший, Лекуона вторым</b>\n\nНа второй день тестов на трассе Рикардо Тормо Лоренцо Бальдассарри закончил 2026 год с лучшим временем 1:31.987, единственным быстрее 1:32.\n\nИкер Лекуона отстал всего на 106 тысячных, хотя упал в повороте 2. Он ездил на новом маятнике Ducati, с которым в первый день был быстрейшим Сэм Лоус, и занимался в основном новым регламентом: электроникой и подачей топлива. Из проблем у Ducati: при низких температурах трудно прогреть карбон-керамические тормоза Brembo до рабочего диапазона. Лоуса на трассе во второй день не было, он ездил только в среду.\n\nИсточник: Soymotero",
+      "created_at": "2026-12-13T04:17:57.835Z"
     }
   ]
 }
