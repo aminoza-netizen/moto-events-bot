@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:13:46.669Z",
+  "generated_at": "2026-12-16T00:18:11.898Z",
   "events": [
     {
       "id": "5478e038d2",
@@ -170,6 +170,76 @@
       "full_ru": "🎅 <b>Moto Papanoelada Vega Baja 2026 (Rafal)</b>\n\nРождественский мотовыезд со сбором игрушек для детей (кампания LUMA «Ningún niño sin juguete»). Старт в 18:00. Маршрут: Рафаль, Альморади, Альгорфа, Бенехусар, Хакарилья, Бигастро. Приезжайте в костюме Папы Ноэля, украсьте мотоцикл и возьмите игрушку.\n\n📍 <b>Место:</b> Plaza de España, Рафаль\n\nИсточник: Alma & Asfalto (LUMA)"
     },
     {
+      "id": "239f4b6041",
+      "title": "1a Papanoelada Solidària de Castellar del Vallès 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Castellar del Vallès",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Plaça de la Fàbrica Nova, Кастельяр-дель-Вальес (Барселона)",
+      "url": "https://www.eventomotor.com/evento/1a-papanoelada-solidaria-de-castellar-del-valles-2026-12-19",
+      "image_url": null,
+      "short_ru": "Первая папаноэлада в Кастельяр-дель-Вальесе, маршрут стартует в 18:30.",
+      "full_ru": "🎅 <b>1a Papanoelada Solidària de Castellar del Vallès 2026</b>\n\nПервая в городе папаноэлада: на площади собирают подарки. Мотомаршрут стартует в 18:30.\n\n📍 <b>Место:</b> Plaça de la Fàbrica Nova, Кастельяр-дель-Вальес (Барселона)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "783c1d3f6a",
+      "title": "Passejada Motera de Nadal i Solidària IPA Badalona 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Badalona",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Rambla del Gorg, Бадалона (Барселона)",
+      "url": "https://www.eventomotor.com/evento/passejada-motera-de-nadal-i-solidaria-ipa-badalona-2026-12-19",
+      "image_url": null,
+      "short_ru": "Рождественская мотопрогулка в Бадалоне в пользу исследований редких болезней.",
+      "full_ru": "🎅 <b>Passejada Motera de Nadal i Solidària IPA Badalona 2026</b>\n\nРождественская мотопрогулка организации IPA Badalona. Сбор средств идёт на исследования редких заболеваний. Старт от Rambla del Gorg.\n\n📍 <b>Место:</b> Rambla del Gorg, Бадалона (Барселона)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "54a510d3d3",
+      "title": "7ª Papanoelada Benéfica de Los Palacios y Villafranca 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Los Palacios y Villafranca",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Sede Motoclub Los Esponjas, Лос-Паласиос-и-Вильяфранка (Севилья)",
+      "url": "https://www.eventomotor.com/evento/7-a-papanoelada-benefica-de-los-palacios-y-villafranca-2026-12-19",
+      "image_url": null,
+      "short_ru": "Благотворительная папаноэлада Motoclub Los Esponjas, затем встреча в парке Las Marismas.",
+      "full_ru": "🎅 <b>7ª Papanoelada Benéfica de Los Palacios y Villafranca 2026</b>\n\nMotoclub Los Esponjas проводит маршрут, после него общий сбор в парке Las Marismas. Деньги идут ассоциации Паркинсона Нижней Гвадалквивир.\n\n📍 <b>Место:</b> Sede Motoclub Los Esponjas, Лос-Паласиос-и-Вильяфранка (Севилья)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "8160e05a7b",
+      "title": "V Papanoelada Motera de Llanes 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Llanes",
+      "region": "",
+      "zone": "Астурия",
+      "venue": "Ayuntamiento de Llanes, Льянес (Астурия)",
+      "url": "https://www.eventomotor.com/evento/v-papanoelada-motera-de-llanes-2026-12-19",
+      "image_url": null,
+      "short_ru": "Пятая папаноэлада в Льянесе, старт в 11:00 от мэрии.",
+      "full_ru": "🎅 <b>V Papanoelada Motera de Llanes 2026</b>\n\nПятая папаноэлада объезжает населённые пункты округа Льянес. Старт в 11:00 от мэрии.\n\n📍 <b>Место:</b> Ayuntamiento de Llanes, Льянес (Астурия)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "722c3f6a30",
+      "title": "X Papanoelada Motera de La Rioja 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Logroño",
+      "region": "",
+      "zone": "Ла-Риоха",
+      "venue": "Aparcamiento del Palacio de los Deportes, Логроньо (Ла-Риоха)",
+      "url": "https://www.eventomotor.com/evento/x-papanoelada-motera-de-la-rioja-2026-12-19",
+      "image_url": null,
+      "short_ru": "Десятая папаноэлада Ла-Риохи, старт с парковки Дворца спорта в Логроньо.",
+      "full_ru": "🎅 <b>X Papanoelada Motera de La Rioja 2026</b>\n\nБлаготворительный маршрут стартует с парковки Дворца спорта в Логроньо, с остановками по Ла-Риохе, в том числе в Нахере.\n\n📍 <b>Место:</b> Aparcamiento del Palacio de los Deportes, Логроньо (Ла-Риоха)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "9d45699fa8",
       "title": "Resistència Terra dels Cingles",
       "date": "2026-12-20",
@@ -280,6 +350,62 @@
       "image_url": null,
       "short_ru": "Папаноэлада в Лос-Монтесинос и Сан-Мигель-де-Салинас, старт в 10:00.",
       "full_ru": "🎅 <b>Moto Papanoelada Los Montesinos - San Miguel de Salinas 2026</b>\n\nРождественский мотовыезд со сбором игрушек для детей (кампания LUMA «Ningún niño sin juguete»). Старт в 10:00. Приезжайте в костюме Папы Ноэля, украсьте мотоцикл и возьмите игрушку.\n\n📍 <b>Место:</b> Old Station, Лос-Монтесинос\n\nИсточник: Alma & Asfalto (LUMA)"
+    },
+    {
+      "id": "8130e3156d",
+      "title": "IV Papanoelada Motera Solidaria de Coria del Río 2026",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Coria del Río",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Recinto Ferial, Корья-дель-Рио (Севилья)",
+      "url": "https://www.eventomotor.com/evento/iv-papanoelada-motera-solidaria-de-coria-del-rio-2026-12-20",
+      "image_url": null,
+      "short_ru": "Четвёртая папаноэлада Moto Club Coria, старт от выставочной площади.",
+      "full_ru": "🎅 <b>IV Papanoelada Motera Solidaria de Coria del Río 2026</b>\n\nРождественский мотовыезд с благотворительностью. Приезжайте в костюме Папы Ноэля. Организатор: Moto Club Coria.\n\n📍 <b>Место:</b> Recinto Ferial, Корья-дель-Рио (Севилья)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "28405d1d43",
+      "title": "Papanoelada Los Turbantes de Dos Hermanas 2026",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Dos Hermanas",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Calle Arenoso 10, Дос-Эрманас (Севилья)",
+      "url": "https://www.eventomotor.com/evento/papanoelada-los-turbantes-de-dos-hermanas-2026-12-20",
+      "image_url": null,
+      "short_ru": "Папаноэлада клуба Los Turbantes, старт и финиш у их клуба.",
+      "full_ru": "🎅 <b>Papanoelada Los Turbantes de Dos Hermanas 2026</b>\n\nКлуб Los Turbantes стартует от своей штаб-квартиры и после маршрута возвращается туда же.\n\n📍 <b>Место:</b> Calle Arenoso 10, Дос-Эрманас (Севилья)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "662021c008",
+      "title": "Papanoelada Motera Solidaria de Valdemoro 2026",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "city": "Valdemoro",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Avenida de España, Вальдеморо (Мадрид)",
+      "url": "https://www.eventomotor.com/evento/papanoelada-motera-solidaria-de-valdemoro-2026-12-20",
+      "image_url": null,
+      "short_ru": "Папаноэлада в Вальдеморо в рамках благотворительного дня Avalso.",
+      "full_ru": "🎅 <b>Papanoelada Motera Solidaria de Valdemoro 2026</b>\n\nБлаготворительный день Avalso начинается на площади Конституции, а мотомаршрут позже стартует с проспекта Испании и возвращается на площадь.\n\n📍 <b>Место:</b> Avenida de España, Вальдеморо (Мадрид)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "8569a03c4a",
+      "title": "Ruta Motera Invierno - Cazorla 2026",
+      "date": "2026-12-20",
+      "end_date": "2026-12-21",
+      "city": "Cazorla",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Кассорла (Хаэн)",
+      "url": "https://www.eventomotor.com/evento/ruta-motera-invierno-2026-12-20",
+      "image_url": null,
+      "short_ru": "Зимний мотомаршрут в горах Касорлы, 20-21 декабря.",
+      "full_ru": "🏔 <b>Ruta Motera Invierno - Cazorla 2026</b>\n\nЗимняя выездная встреча в Касорле. Подробности программы организаторы пока не публиковали.\n\n📍 <b>Место:</b> Кассорла (Хаэн)\n\nИсточник: EventoMotor"
     },
     {
       "id": "6eb69d0a55",
@@ -576,6 +702,20 @@
       "full_ru": "🏍 <b>Tandas Bike Promotion Valencia — 30 января–2 февраля 2027</b>\n\nС 30 января по 2 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. Формат на 2 или 4 дня.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
     },
     {
+      "id": "9a95ed3084",
+      "title": "Estrella de Javalambre - Manzanera 2027",
+      "date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "city": "Manzanera",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Манcанера (Теруэль), место уточняется",
+      "url": "https://www.eventomotor.com/evento/estrella-de-javalambre-manzanera-2027-01-30",
+      "image_url": null,
+      "short_ru": "Зимняя моторалли в Мансанере, 30-31 января 2027.",
+      "full_ru": "❄ <b>Estrella de Javalambre - Manzanera 2027</b>\n\nДве дня мототуризма в Мансанере (Теруэль). Точное место пока не подтверждено.\n\n📍 <b>Место:</b> Манcанера (Теруэль), место уточняется\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "340344f3cd",
       "title": "42ª Concentración Invernal de Motos Villa de Rota 2027",
       "date": "2027-02-05",
@@ -630,6 +770,34 @@
       "image_url": null,
       "short_ru": "23–25 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. ",
       "full_ru": "🏍 <b>Tandas Bike Promotion Valencia — конец февраля 2027</b>\n\n23–25 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. \n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
+    },
+    {
+      "id": "305fa51566",
+      "title": "XI Reunión Motera Los Dame Algo 2027",
+      "date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "city": "Torreblanca",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Torreblanca, Севилья",
+      "url": "https://www.eventomotor.com/evento/xi-reunion-motera-los-dame-algo-2027-02-28",
+      "image_url": null,
+      "short_ru": "Одиннадцатый сбор Peña Los Dame Algo, дата предварительная.",
+      "full_ru": "🏍 <b>XI Reunión Motera Los Dame Algo 2027</b>\n\nОдиннадцатая встреча мотоклуба Los Dame Algo. Дата предварительная, программа не опубликована.\n\n📍 <b>Место:</b> Torreblanca, Севилья\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "53c6b4de54",
+      "title": "20ª Concentración El Mijar Motero 2027",
+      "date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "city": "Mairena del Aljarafe",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "La Base, Polígono Industrial PISA, Майрена-дель-Альхарафе (Севилья)",
+      "url": "https://www.eventomotor.com/evento/20-a-concentracion-el-mijar-motero-2027-03-06",
+      "image_url": null,
+      "short_ru": "Двадцатая встреча El Mijar Motero в Майрена-дель-Альхарафе.",
+      "full_ru": "🏍 <b>20ª Concentración El Mijar Motero 2027</b>\n\nЮбилейная, двадцатая встреча в Майрена-дель-Альхарафе. Точка сбора La Base.\n\n📍 <b>Место:</b> La Base, Polígono Industrial PISA, Майрена-дель-Альхарафе (Севилья)\n\nИсточник: EventoMotor"
     },
     {
       "id": "2b21131efc",
@@ -730,6 +898,20 @@
       "full_ru": "🏍 <b>Campeonato de España de Trial — Aitona 2027</b>\n\nЭтап чемпионата Испании по триалу 11 апреля.\n\n📍 <b>Локация:</b> Aitona, Льейда\n\nИсточник: Федерация мотоспорта Каталонии"
     },
     {
+      "id": "e861651b50",
+      "title": "V Encuentro de Motos Clásicas Ciudad de Lebrija 2027",
+      "date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "city": "Lebrija",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Лебриха (Севилья), место уточняется",
+      "url": "https://www.eventomotor.com/evento/v-encuentro-de-motos-clasicas-ciudad-de-lebrija-2027-04-11",
+      "image_url": null,
+      "short_ru": "Пятая встреча классических мотоциклов в Лебрихе.",
+      "full_ru": "🏍 <b>V Encuentro de Motos Clásicas Ciudad de Lebrija 2027</b>\n\nПятая встреча владельцев классических мотоциклов при поддержке мэрии.\n\n📍 <b>Место:</b> Лебриха (Севилья), место уточняется\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "b72e6c121d",
       "title": "XLVI Concentración Nacional Colònia de Sant Jordi 2027",
       "date": "2027-04-15",
@@ -826,6 +1008,20 @@
       "image_url": null,
       "short_ru": "Мотофестиваль на Мар-Менор",
       "full_ru": "🏍 <b>Hot Rally San Javier 2027</b>\n\nМотоконцентрация 27–30 мая. Взнос и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Santiago de la Ribera, Мурсия\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "e78054c940",
+      "title": "XXIV Concentración Motera Las Águilas 2027",
+      "date": "2027-06-11",
+      "end_date": "2027-06-13",
+      "city": "El Saucejo",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Эль-Саусехо (Севилья), место уточняется",
+      "url": "https://www.eventomotor.com/evento/xxiv-concentracion-motera-las-aguilas-2027-06-11",
+      "image_url": null,
+      "short_ru": "24-й слёт Las Águilas в Эль-Саусехо, 11-13 июня, даты предварительные.",
+      "full_ru": "🏍 <b>XXIV Concentración Motera Las Águilas 2027</b>\n\nДвадцать четвёртый слёт Las Águilas. Даты предварительные, программа ещё не опубликована.\n\n📍 <b>Место:</b> Эль-Саусехо (Севилья), место уточняется\n\nИсточник: EventoMotor"
     },
     {
       "id": "032df04d69",
@@ -1050,24 +1246,6 @@
       "created_at": "2026-12-16T00:13:46.280Z"
     },
     {
-      "title": "Изан Гевара перенёс две операции перед стартом в MotoGP",
-      "url": "https://www.motosan.es/motogp/izan-guevara-se-somete-a-una-doble-operacion-para-llegar-al-100-a-motogp/",
-      "post_ru": "🩹 <b>Изан Гевара перенёс две операции перед стартом в MotoGP</b>\n\n14 декабря в Барселоне новичок Pramac Yamaha прооперировал правое предплечье: микрохирургия периферических нервов и лечение компартмент-синдрома.\n\nЦель в том, чтобы дебютировать в королевском классе на 100%.\n\nИсточник: Motosan",
-      "created_at": "2026-12-16T00:13:46.280Z"
-    },
-    {
-      "title": "Маркес ответил Росси и не стал спорить про 2015 год",
-      "url": "https://www.motociclismo.es/mundial-motogp/marc-marquez-sobre-ultimas-acusaciones-valentino-rossi-voy-decir-muy-claro_337839_102.html",
-      "post_ru": "💬 <b>Маркес ответил Росси и не стал спорить про 2015 год</b>\n\nРосси неделю назад в подкасте снова заявил, что заслужил титул 2015 года. Маркес сказал, что предпочитает вспоминать Росси-гонщика.\n\nХорхе Лоренсо ответил жёстче: в 2015 он был быстрее и заслужил чемпионство, и привёл цифры.\n\nИсточник: Motociclismo, Motorsport.com",
-      "created_at": "2026-12-16T00:13:46.280Z"
-    },
-    {
-      "title": "Маркес ушёл из MotoGP из-за двоения в глазах",
-      "url": "https://www.motorpasionmoto.com/motogp/marc-marquez-ex-piloto-motogp-me-voy-doble-vision-he-empezado-a-tener-miedo-no-mi-fisico",
-      "post_ru": "👁 <b>Маркес ушёл из MotoGP из-за двоения в глазах</b>\n\nВ интервью El Periódico он объяснил: дело не в физической форме и не в усталости. После нескольких падений пять месяцев его мучила диплопия, и он перестал вести обычную жизнь.\n\nСтрасть к гонкам осталась, но он не хочет рисковать необратимыми последствиями новых ударов головой.\n\nИсточник: Motorpasión Moto",
-      "created_at": "2026-12-16T00:13:46.280Z"
-    },
-    {
       "title": "MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне",
       "url": "https://www.motogp.com/es/blog-articles/motogp-2027-schedule-race-dates-circuits-how-to-sync-calendar/1184232",
       "post_ru": "📅 <b>MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне</b>\n\nСезон начнётся 7 марта в Таиланде (Бурирам) и закончится 26–28 ноября в Валенсии.\n\nГран-при Испании в Хересе: 7–9 мая (в ряде источников дата помечена как предварительная). Гран-при Каталонии: 11–13 июня.\n\nИсточник: MotoGP.com",
@@ -1138,6 +1316,24 @@
       "url": "https://www.motociclismo.es/deporte/tvs-entra-en-moto2-compra-50-reds-por-12-millones-euros_337691_102.html",
       "post_ru": "🤝 <b>TVS купила половину команды Moto2</b>\n\nИндийская компания заплатила 1,2 млн € за 50% команды REDS. С 2027 года она называется TVS REDS Racing, за неё выступят Арон Канет и Барри Балтус.\n\nИсточник: Motociclismo",
       "created_at": "2026-12-14T17:59:47.516Z"
+    },
+    {
+      "title": "QJ Motor SRT 900: скидка 1 000 € в конце года",
+      "url": "https://www.motor16.com/motos/qj-motor-srt-900-oferta/",
+      "post_ru": "💸 <b>QJ Motor SRT 900: скидка 1 000 € в конце года</b>\n\nSRT 900S теперь 7 299 €, SRT 900SX 7 699 €. В комплекте алюминиевые кофры, страховка на первый год и 6 лет гарантии.\n\n95 л. с., есть версия 35 кВт для A2 по той же цене.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "Aprilia готовит маленькую Tuareg под A2",
+      "url": "https://www.motor16.com/las-ultimas-noticias/aprilia-tuareg-457-trail-a2/",
+      "post_ru": "🗻 <b>Aprilia готовит маленькую Tuareg под A2</b>\n\nГлава индийского подразделения Piaggio подтвердил разработку нового adventure. Ожидается мотор 457 см³ от RS 457.\n\nНазвания, цены и даты нет. Индийские издания прогнозируют дебют в 2028.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "Airbag-жилет Honda теперь одного размера",
+      "url": "https://www.motor16.com/las-ultimas-noticias/chaleco-airbag-honda-talla-unica/",
+      "post_ru": "🦺 <b>Airbag-жилет Honda теперь одного размера</b>\n\nЖилет на технологии In&motion подгоняется регулировками под фигуру и количество слоёв одежды. Провод к мотоциклу не нужен.\n\nЕсть режимы для города и дорог, трека и бездорожья.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T17:59:47.515Z"
     }
   ]
 }
