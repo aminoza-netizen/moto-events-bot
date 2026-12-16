@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:00:00.694Z",
+  "generated_at": "2026-12-16T14:48:09.286Z",
   "events": [
     {
       "id": "5478e038d2",
@@ -238,6 +238,20 @@
       "image_url": null,
       "short_ru": "Десятая папаноэлада Ла-Риохи, старт с парковки Дворца спорта в Логроньо.",
       "full_ru": "🎅 <b>X Papanoelada Motera de La Rioja 2026</b>\n\nБлаготворительный маршрут стартует с парковки Дворца спорта в Логроньо, с остановками по Ла-Риохе, в том числе в Нахере.\n\n📍 <b>Место:</b> Aparcamiento del Palacio de los Deportes, Логроньо (Ла-Риоха)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "2d9817211c",
+      "title": "Homenaje motero «Por Urda» 2026",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Urda",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Эрмита в Урде (Толедо)",
+      "url": "https://www.motociclismo.es/noticias/mundo-moto-se-une-por-urda-horarios-programa-homenaje-victimas-accidente_337900_102.html",
+      "image_url": null,
+      "short_ru": "Мотоциклисты чтят память жертв железнодорожной аварии, сбор с 10:30.",
+      "full_ru": "🕯 <b>Мотоциклисты едут в Урду почтить жертв аварии поезда</b>\n\nСбор 10:30-12:00, в 13:00 возложение цветов у эрмиты, в 14:00 минута молчания и «рёв тишины»: два одновременных прогазовывания.\n\n📍 <b>Место:</b> Урда (Толедо)\n\nИсточник: Motociclismo"
     },
     {
       "id": "9d45699fa8",
@@ -772,6 +786,34 @@
       "full_ru": "🏍 <b>Tandas Bike Promotion Valencia — конец февраля 2027</b>\n\n23–25 февраля 2027 на трассе Рикардо Тормо в Честе пройдут трек-дни Bike Promotion. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. \n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Честе (Валенсия)"
     },
     {
+      "id": "0d29e2e47a",
+      "title": "Motorbeach 2027 - La Invernal",
+      "date": "2027-02-26",
+      "end_date": "2027-03-01",
+      "city": "Cuevas del Almanzora",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Playa de Palomares, Куэвас-дель-Альмансора (Альмерия)",
+      "url": "https://www.eventomotor.com/evento/motorbeach-la-invernal-2027-02-26",
+      "image_url": null,
+      "short_ru": "Зимний фестиваль мотоциклов, машин и мотокультуры на пляже.",
+      "full_ru": "🏖 <b>Motorbeach 2027 - La Invernal</b>\n\nЗимний фестиваль мотоциклов, машин и мотокультуры на пляже.\n\n📍 <b>Место:</b> Playa de Palomares, Куэвас-дель-Альмансора (Альмерия)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "ae4f036d25",
+      "title": "ClassicMadrid 2027",
+      "date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "city": "Madrid",
+      "region": "",
+      "zone": "Мадрид",
+      "venue": "Pabellón de Cristal, Casa de Campo, Мадрид",
+      "url": "https://www.eventomotor.com/evento/classicmadrid-2027-02-26",
+      "image_url": null,
+      "short_ru": "Салон классических автомобилей и мотоциклов в Мадриде.",
+      "full_ru": "🏛 <b>ClassicMadrid 2027</b>\n\nСалон классических автомобилей и мотоциклов в Мадриде.\n\n📍 <b>Место:</b> Pabellón de Cristal, Casa de Campo, Мадрид\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "305fa51566",
       "title": "XI Reunión Motera Los Dame Algo 2027",
       "date": "2027-02-28",
@@ -784,6 +826,20 @@
       "image_url": null,
       "short_ru": "Одиннадцатый сбор Peña Los Dame Algo, дата предварительная.",
       "full_ru": "🏍 <b>XI Reunión Motera Los Dame Algo 2027</b>\n\nОдиннадцатая встреча мотоклуба Los Dame Algo. Дата предварительная, программа не опубликована.\n\n📍 <b>Место:</b> Torreblanca, Севилья\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "bf7547938f",
+      "title": "MXGP de Andalucía - Almonte 2027",
+      "date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "city": "Almonte",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Альмонте (Уэльва), трасса уточняется",
+      "url": "https://www.eventomotor.com/evento/mxgp-andalucia-almonte-2027-02-28",
+      "image_url": null,
+      "short_ru": "Старт чемпионата мира по мотокроссу 2027 в Альмонте.",
+      "full_ru": "🏔 <b>MXGP de Andalucía - Almonte 2027</b>\n\nСтарт чемпионата мира по мотокроссу 2027 в Альмонте.\n\n📍 <b>Место:</b> Альмонте (Уэльва), трасса уточняется\n\nИсточник: EventoMotor"
     },
     {
       "id": "53c6b4de54",
@@ -812,6 +868,34 @@
       "image_url": null,
       "short_ru": "12–14 марта 2027 Bike Promotion проводит трек-дни на новой для себя трассе в Фуэнте-Аламо (регион Мурсия), в часе-полутора езды от Аликанте. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. ",
       "full_ru": "🏍 <b>Tandas Bike Promotion Fuente Álamo — март 2027</b>\n\n12–14 марта 2027 Bike Promotion проводит трек-дни на новой для себя трассе в Фуэнте-Аламо (регион Мурсия), в часе-полутора езды от Аликанте. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. \n\n📍 <b>Локация:</b> Circuito de Fuente Álamo (Мурсия)"
+    },
+    {
+      "id": "bdfac02629",
+      "title": "Rider Fest 2027 - Antas",
+      "date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "city": "Antas",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Антас (Альмерия)",
+      "url": "https://www.eventomotor.com/evento/rider-fest-antas-2027-03-12",
+      "image_url": null,
+      "short_ru": "Три дня маршрутов и мототуризма в Антасе.",
+      "full_ru": "🏍 <b>Rider Fest 2027 - Antas</b>\n\nТри дня маршрутов и мототуризма в Антасе. Своя программа и регистрация.\n\n📍 <b>Место:</b> Антас (Альмерия)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "fdf70ae8b8",
+      "title": "Antic Auto Alicante 2027",
+      "date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "city": "Elche",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "IFA Fira Alacant, Эльче (Аликанте)",
+      "url": "https://www.eventomotor.com/evento/antic-auto-alicante-2027-03-13",
+      "image_url": null,
+      "short_ru": "22-я выставка классической техники в Эльче, в том числе мотоциклы.",
+      "full_ru": "🚗 <b>Antic Auto Alicante 2027</b>\n\n22-я выставка классической техники в Эльче, в том числе мотоциклы.\n\n📍 <b>Место:</b> IFA Fira Alacant, Эльче (Аликанте)\n\nИсточник: EventoMotor"
     },
     {
       "id": "1e40e28d94",
@@ -854,6 +938,48 @@
       "image_url": null,
       "short_ru": "Чемпионат мира WorldSBK возвращается в Честе через 17 лет: 2–4 апреля 2027, третий этап сезона.",
       "full_ru": "🏍 <b>WorldSBK 2027 в Честе</b>\n\nЧемпионат мира по супербайку возвращается на «Рикардо Тормо» через 17 лет: 2–4 апреля 2027 года, третий этап сезона. Билеты уже в продаже, в них входят трибуны и паддок на все три дня; стартовая скидка 25% действует до 29 ноября 2026 года.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Cheste (Валенсия)\n\nИсточник: Valencia News"
+    },
+    {
+      "id": "54ba9bf699",
+      "title": "EnduroGP de España - Valverde del Camino 2027",
+      "date": "2027-04-02",
+      "end_date": "2027-04-04",
+      "city": "Valverde del Camino",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Вальверде-дель-Камино (Уэльва)",
+      "url": "https://www.eventomotor.com/evento/endurogp-espana-valverde-camino-2027-04-02",
+      "image_url": null,
+      "short_ru": "Первый этап чемпионата мира по эндуро 2027.",
+      "full_ru": "🌲 <b>EnduroGP de España - Valverde del Camino 2027</b>\n\nПервый этап чемпионата мира по эндуро 2027.\n\n📍 <b>Место:</b> Вальверде-дель-Камино (Уэльва)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "75d35ff5c4",
+      "title": "Madrid X Moto 2027",
+      "date": "2027-04-02",
+      "end_date": "2027-04-04",
+      "city": "Parla",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "La Torre - Ciudad del Conductor, Парла (Мадрид)",
+      "url": "https://www.eventomotor.com/evento/madrid-x-moto-2027-04-02",
+      "image_url": null,
+      "short_ru": "Мотовыставка под Мадридом с расширенной программой.",
+      "full_ru": "🏍 <b>Madrid X Moto 2027</b>\n\nМотовыставка под Мадридом с расширенной программой.\n\n📍 <b>Место:</b> La Torre - Ciudad del Conductor, Парла (Мадрид)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "393d4ec007",
+      "title": "The Rebel Monkey Ride - Madrid 2027",
+      "date": "2027-04-09",
+      "end_date": "2027-04-11",
+      "city": "Madrid",
+      "region": "",
+      "zone": "Мадрид",
+      "venue": "Мадрид, место уточняется",
+      "url": "https://www.eventomotor.com/evento/the-rebel-monkey-ride-madrid-2027-04-09",
+      "image_url": null,
+      "short_ru": "Мотомарафон на выносливость: 1 600 км максимум за 24 часа.",
+      "full_ru": "⏱ <b>The Rebel Monkey Ride - Madrid 2027</b>\n\nМотомарафон на выносливость: 1 600 км максимум за 24 часа.\n\n📍 <b>Место:</b> Мадрид, место уточняется\n\nИсточник: EventoMotor"
     },
     {
       "id": "a1e527e374",
@@ -926,6 +1052,48 @@
       "full_ru": "🏍 <b>XLVI Concentración Nacional Colònia de Sant Jordi 2027</b>\n\nНациональная мотоконцентрация 15–18 апреля.\n\n📍 <b>Локация:</b> Colònia de Sant Jordi, Майорка\n\nИсточник: EventoMotor"
     },
     {
+      "id": "7a5a98b202",
+      "title": "TrialGP de España - Benahavís 2027",
+      "date": "2027-04-16",
+      "end_date": "2027-04-18",
+      "city": "Benahavís",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Бенаавис (Малага)",
+      "url": "https://www.eventomotor.com/evento/trialgp-espana-benahavis-2027-04-16",
+      "image_url": null,
+      "short_ru": "Открытие чемпионата мира по триалу 2027.",
+      "full_ru": "🪨 <b>TrialGP de España - Benahavís 2027</b>\n\nОткрытие чемпионата мира по триалу 2027.\n\n📍 <b>Место:</b> Бенаавис (Малага)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "d97383d49b",
+      "title": "MXGP de España - Mérida 2027",
+      "date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "city": "Mérida",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Мерида (Бадахос), трасса уточняется",
+      "url": "https://www.eventomotor.com/evento/mxgp-espana-merida-2027-04-17",
+      "image_url": null,
+      "short_ru": "Гран-при Испании по мотокроссу в Мериде.",
+      "full_ru": "🏔 <b>MXGP de España - Mérida 2027</b>\n\nГран-при Испании по мотокроссу в Мериде.\n\n📍 <b>Место:</b> Мерида (Бадахос), трасса уточняется\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "ec69ad2b46",
+      "title": "EnduroGP de España II - Oliana 2027",
+      "date": "2027-04-23",
+      "end_date": "2027-04-25",
+      "city": "Oliana",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Олиана (Льейда, Каталония)",
+      "url": "https://www.eventomotor.com/evento/endurogp-espana-ii-oliana-2027-04-23",
+      "image_url": null,
+      "short_ru": "Второй испанский этап чемпионата мира по эндуро.",
+      "full_ru": "🌲 <b>EnduroGP de España II - Oliana 2027</b>\n\nВторой испанский этап чемпионата мира по эндуро.\n\n📍 <b>Место:</b> Олиана (Льейда, Каталония)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "ab74ac24e8",
       "title": "Moto Madness 2027",
       "date": "2027-04-29",
@@ -968,6 +1136,20 @@
       "full_ru": "🏍 <b>XXII Ruta de los Penitentes 2027</b>\n\nДвадцать второй мототуристический сбор в Пиренеях с базой в Baños de Panticosa. Цены и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Baños de Panticosa, Пантикоса (Уэска)\n\nИсточник: EventoMotor"
     },
     {
+      "id": "8667bab630",
+      "title": "MotoGP - Гран-при Испании 2027 (Херес)",
+      "date": "2027-05-07",
+      "end_date": "2027-05-09",
+      "city": "Jerez de la Frontera",
+      "region": "",
+      "zone": "Андалусия",
+      "venue": "Circuito de Jerez-Ángel Nieto, Херес",
+      "url": "https://www.eventomotor.com/evento/gran-premio-de-espana-de-motogp-2027-05-07",
+      "image_url": null,
+      "short_ru": "Этап чемпионата мира MotoGP в Хересе.",
+      "full_ru": "🏁 <b>MotoGP - Гран-при Испании 2027 (Херес)</b>\n\nЭтап чемпионата мира MotoGP в Хересе. Первый испанский этап сезона 2027.\n\n📍 <b>Место:</b> Circuito de Jerez-Ángel Nieto, Херес\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "61d1a08484",
       "title": "Copa de España de MiniVelocidad — Aspar Circuit 2027",
       "date": "2027-05-08",
@@ -996,6 +1178,20 @@
       "full_ru": "🏍 <b>Campeonato de España de Velocidad (CEV) — Ricardo Tormo 2027</b>\n\nЭтап чемпионата Испании по скорости, 13–16 мая.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo\n\nИсточник: FMCV"
     },
     {
+      "id": "071bf349ea",
+      "title": "WorldSBK - MotorLand Aragón 2027",
+      "date": "2027-05-21",
+      "end_date": "2027-05-23",
+      "city": "Alcañiz",
+      "region": "",
+      "zone": "Арагон",
+      "venue": "MotorLand Aragón, Альканьис (Теруэль)",
+      "url": "https://www.eventomotor.com/evento/worldsbk-motorland-aragon-2027-05-21",
+      "image_url": null,
+      "short_ru": "Этап чемпионата мира по супербайку на MotorLand Aragón.",
+      "full_ru": "🏁 <b>WorldSBK - MotorLand Aragón 2027</b>\n\nЭтап чемпионата мира по супербайку на MotorLand Aragón.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "aad47c6d94",
       "title": "Hot Rally San Javier 2027",
       "date": "2027-05-27",
@@ -1008,6 +1204,20 @@
       "image_url": null,
       "short_ru": "Мотофестиваль на Мар-Менор",
       "full_ru": "🏍 <b>Hot Rally San Javier 2027</b>\n\nМотоконцентрация 27–30 мая. Взнос и программа в источнике не указаны.\n\n📍 <b>Локация:</b> Santiago de la Ribera, Мурсия\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "a4383b0628",
+      "title": "Pyrenees Book 2027 - Benasque",
+      "date": "2027-05-27",
+      "end_date": "2027-05-30",
+      "city": "Benasque",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Бенаске (Уэска)",
+      "url": "https://www.eventomotor.com/evento/pyrenees-book-benasque-2027-05-27",
+      "image_url": null,
+      "short_ru": "Мототуристические маршруты по Пиренеям Уэски.",
+      "full_ru": "⛰ <b>Pyrenees Book 2027 - Benasque</b>\n\nМототуристические маршруты по Пиренеям Уэски.\n\n📍 <b>Место:</b> Бенаске (Уэска)\n\nИсточник: EventoMotor"
     },
     {
       "id": "e78054c940",
@@ -1024,6 +1234,48 @@
       "full_ru": "🏍 <b>XXIV Concentración Motera Las Águilas 2027</b>\n\nДвадцать четвёртый слёт Las Águilas. Даты предварительные, программа ещё не опубликована.\n\n📍 <b>Место:</b> Эль-Саусехо (Севилья), место уточняется\n\nИсточник: EventoMotor"
     },
     {
+      "id": "7f35acf5b9",
+      "title": "MotoGP - Гран-при Каталонии 2027",
+      "date": "2027-06-11",
+      "end_date": "2027-06-13",
+      "city": "Barcelona",
+      "region": "",
+      "zone": "Каталония",
+      "venue": "Circuit de Barcelona-Catalunya, Монмело",
+      "url": "https://www.eventomotor.com/evento/gran-premi-de-catalunya-de-motogp-2027-06-11",
+      "image_url": null,
+      "short_ru": "MotoGP, Moto2 и Moto3 под Барселоной.",
+      "full_ru": "🏁 <b>MotoGP - Гран-при Каталонии 2027</b>\n\nMotoGP, Moto2 и Moto3 под Барселоной. Здесь же чествуют Марка Маркеса.\n\n📍 <b>Место:</b> Circuit de Barcelona-Catalunya, Монмело\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "171185709e",
+      "title": "Kamoto Rider Calanda 2027",
+      "date": "2027-06-11",
+      "end_date": "2027-06-12",
+      "city": "Calanda",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Каланда (Теруэль)",
+      "url": "https://www.eventomotor.com/evento/kamoto-rider-calanda-2027-06-11",
+      "image_url": null,
+      "short_ru": "Асфальтовый мототуристический маршрут без зачёта по скорости.",
+      "full_ru": "🛣 <b>Kamoto Rider Calanda 2027</b>\n\nАсфальтовый мототуристический маршрут без зачёта по скорости.\n\n📍 <b>Место:</b> Каланда (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "d1e80434cc",
+      "title": "Atlantic Ride Galicia 2027",
+      "date": "2027-06-11",
+      "end_date": "2027-06-12",
+      "city": "Rois",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Ройс (Ла-Корунья)",
+      "url": "https://www.eventomotor.com/evento/atlantic-ride-galicia-2027-06-11",
+      "image_url": null,
+      "short_ru": "Первый Atlantic Ride: маршруты 400 и 800 км по Галисии.",
+      "full_ru": "🌊 <b>Atlantic Ride Galicia 2027</b>\n\nПервый Atlantic Ride: маршруты 400 и 800 км по Галисии.\n\n📍 <b>Место:</b> Ройс (Ла-Корунья)\n\nИсточник: EventoMotor"
+    },
+    {
       "id": "032df04d69",
       "title": "Copa de España de MiniVelocidad — Villena 2027",
       "date": "2027-06-19",
@@ -1036,6 +1288,48 @@
       "image_url": null,
       "short_ru": "Кубок Испании по мини-скорости в Вильене",
       "full_ru": "🏍 <b>Copa de España de MiniVelocidad — Villena 2027</b>\n\nГонки минимото 19–20 июня.\n\n📍 <b>Локация:</b> MIR Racing Villena Circuit, Аликанте\n\nИсточник: FMCV"
+    },
+    {
+      "id": "3b13d6debd",
+      "title": "ESBK - MotorLand Aragón 2027",
+      "date": "2027-07-17",
+      "end_date": "2027-07-18",
+      "city": "Alcañiz",
+      "region": "",
+      "zone": "Арагон",
+      "venue": "MotorLand Aragón, Альканьис (Теруэль)",
+      "url": "https://www.eventomotor.com/evento/esbk-motorland-aragon-2027-07-17",
+      "image_url": null,
+      "short_ru": "Этап чемпионата Испании по супербайку.",
+      "full_ru": "🏁 <b>ESBK - MotorLand Aragón 2027</b>\n\nЭтап чемпионата Испании по супербайку. Дата по предварительному календарю трассы.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "5763f3f21b",
+      "title": "MotoGP - Гран-при Арагона 2027",
+      "date": "2027-09-17",
+      "end_date": "2027-09-19",
+      "city": "Alcañiz",
+      "region": "",
+      "zone": "Арагон",
+      "venue": "MotorLand Aragón, Альканьис (Теруэль)",
+      "url": "https://www.eventomotor.com/evento/gran-premio-de-aragon-de-motogp-2027-09-17",
+      "image_url": null,
+      "short_ru": "MotoGP, Moto2 и Moto3 на MotorLand Aragón.",
+      "full_ru": "🏁 <b>MotoGP - Гран-при Арагона 2027</b>\n\nMotoGP, Moto2 и Moto3 на MotorLand Aragón.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "a990b9d58f",
+      "title": "IBEX27 - Indian Motorcycle Event (El Campello)",
+      "date": "2027-09-29",
+      "end_date": "2027-10-03",
+      "city": "El Campello",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Hotel Occidental Pueblo Acantilado, Эль-Кампельо (Аликанте)",
+      "url": "https://www.eventomotor.com/evento/ibex27-indian-motorcycle-event-spain-2027-09-29",
+      "image_url": null,
+      "short_ru": "Встреча владельцев Indian в Аликанте, не более 220 участников.",
+      "full_ru": "🏍 <b>IBEX27 - Indian Motorcycle Event (El Campello)</b>\n\nВстреча владельцев Indian в Аликанте, не более 220 участников.\n\n📍 <b>Место:</b> Hotel Occidental Pueblo Acantilado, Эль-Кампельо (Аликанте)\n\nИсточник: EventoMotor"
     },
     {
       "id": "8de8fc083d",
@@ -1095,6 +1389,84 @@
     }
   ],
   "news": [
+    {
+      "title": "Norton Manx: нейкед V4 на 209 л. с., цена от 22 500 €",
+      "url": "https://soymotero.net/noticia/norton-manx-la-supernaked-v4-de-209-cv-que-quiere-poner-en-aprietos-a-ducati-y-aprilia/",
+      "post_ru": "🏍 <b>Norton Manx: нейкед V4 на 209 л. с., цена от 22 500 €</b>\n\nNorton расширяет новую спортивную линейку: Manx это «голая» версия суперспорта Manx R, с менее радикальной посадкой. Мотор тот же: V4 72° объёмом 1 200 см³, 209 л. с. при 11 500 об/мин и 130 Н·м при 9 000 об/мин, степень сжатия 14:1.\n\nДля британского рынка объявлены три комплектации, цены в пересчёте от примерно 22 500 € до 35 700 € за версию Signature. Это до 10 800 € дешевле аналогичных версий Manx R.\n\nИсточник: Soymotero (по MCN)",
+      "created_at": "2026-12-13T04:17:57.841Z"
+    },
+    {
+      "title": "Просроченная ITV: 200 евро и что разрешено без техосмотра",
+      "url": "https://www.motor16.com/las-ultimas-noticias/multa-itv-caducada-200-euros-justicia/",
+      "post_ru": "🔧 <b>ITV просрочена: что можно и что нельзя</b>\n\nШтраф за езду без действующего техосмотра: 200 €, баллы не снимают. При оплате в течение 20 дней будет 100 €.\n\nС просроченной ITV можно доехать только на станцию техосмотра или в мастерскую: по предварительной записи и кратчайшим путём.\n\nОтдельные штрафы суды отменяли, когда нарушение не было доказано. Само правило не изменилось.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T04:59:05.435Z"
+    },
+    {
+      "title": "Dainese Smart GO: электронный airbag весом 780 г",
+      "url": "https://www.moto1pro.com/actualidad/dainese-presenta-en-madrid-su-nuevo-airbag-smart-go-con-dani-pedrosa-y-pol-espargaro",
+      "post_ru": "🦺 <b>Dainese Smart GO: электронный airbag весом 780 г</b>\n\nНовинку показали в Мадриде с участием Дани Педросы и Пола Эспаргаро. Носить можно поверх одежды или под ней.\n\nИдея в том, чтобы airbag надевали и в обычные ежедневные поездки, а не только на треке.\n\nИсточник: Moto1Pro",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "Обгонял под камерой Pegasus, а потом заявил о краже номера",
+      "url": "https://www.motorpasionmoto.com/seguridad/pillada-epica-le-pillo-pegasus-dgt-volviendo-motogp-al-llegar-a-casa-denuncio-que-le-habian-robado-moto",
+      "post_ru": "🚁 <b>Обгонял под камерой Pegasus, а потом заявил о краже номера</b>\n\n30 августа мотоциклист возвращался с MotoGP в Арагоне и делал запрещённые обгоны с пассажиром. Заметив вертолёт DGT, он подал заявление, что у него украли номерной знак.\n\nНе помогло: владельца установили, и теперь его подозревают в опасном вождении, это уже уголовная статья.\n\nИсточник: Motorpasión Moto",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "Suzuki SV-7S 2027: преемник SV650",
+      "url": "https://www.motor16.com/las-ultimas-noticias/suzuki-sv-7s-2027-naked-a2-precio/",
+      "post_ru": "🏍 <b>Suzuki SV-7S 2027: преемник SV650</b>\n\nV-twin 645 см³, TFT-экран, контроль тяги, подходит под A2.\n\nВ США стоит 7 899 долларов, первые байки уже выдают. Цена и срок для Испании не объявлены.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "CFMoto V4SR-RR: 213 л. с. и 197 кг",
+      "url": "https://www.motor16.com/las-ultimas-noticias/cfmoto-v4sr-rr-homologada-213-cv/",
+      "post_ru": "🚀 <b>CFMoto V4SR-RR: 213 л. с. и 197 кг</b>\n\nКитайский супербайк с V4 998 см³ прошёл омологацию в Китае. Масса в снаряжённом состоянии 197 кг, подтверждённая максималка 315,8 км/ч.\n\nЦену и дату выпуска пока не назвали, европейская омологация впереди.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "Triumph Tiger 900 2027: радары и цена от 14 895 €",
+      "url": "https://www.motorpasionmoto.com/trail/triumph-tiger-900-2027",
+      "post_ru": "🐅 <b>Triumph Tiger 900 2027: радары и цена от 14 895 €</b>\n\nРядный трёхцилиндровый 888 см³ доработали: 109 л. с., 93 Н·м, первые передачи короче. Появились радарные ассистенты, подвеска Showa и Apple CarPlay.\n\nЧетыре версии: GT, GT Pro, GT Pro A2 и Rally Pro. В салонах с февраля 2027.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-16T00:13:46.280Z"
+    },
+    {
+      "title": "Ралли Дакар 2027: старт в Португалии, финиш в Марракеше",
+      "url": "https://www.diariomotor.com/competicion/noticia/rally-dakar-2027-portugal-marruecos/",
+      "post_ru": "🏜 <b>Ралли Дакар 2027: старт в Португалии, финиш в Марракеше</b>\n\nИз-за переноса из Саудовской Аравии ралли пройдёт с 9 по 23 января 2027. Старт в Лоле-Фару, дальше почти весь маршрут по Марокко.\n\nЗаводская Red Bull KTM: Лусиано Бенавидес, Дэниел Сандерс и Эдгар Канет. Из испанцев ещё стоит следить за Лоренсо Сантолино (Sherco).\n\nИсточник: Diariomotor, Red Bull",
+      "created_at": "2026-12-16T00:13:46.269Z"
+    },
+    {
+      "title": "BMW M 1000 RS: 45 790 € в Испании",
+      "url": "https://www.motociclismo.es/novedades/bmw-1000-rs-45790-euros-en-espana-naked-218-cv-limitada-1000-unidades_337732_102.html",
+      "post_ru": "🏍 <b>BMW M 1000 RS: 45 790 € в Испании</b>\n\nНейкед на 218 л. с., всего 1 000 экземпляров на весь мир. Цена для материковой Испании и Балеар включает доставку, НДС и регистрационный налог.\n\nВ салонах с марта 2027.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-14T17:59:47.515Z"
+    },
+    {
+      "title": "MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне",
+      "url": "https://www.motogp.com/es/blog-articles/motogp-2027-schedule-race-dates-circuits-how-to-sync-calendar/1184232",
+      "post_ru": "📅 <b>MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне</b>\n\nСезон начнётся 7 марта в Таиланде (Бурирам) и закончится 26–28 ноября в Валенсии.\n\nГран-при Испании в Хересе: 7–9 мая (в ряде источников дата помечена как предварительная). Гран-при Каталонии: 11–13 июня.\n\nИсточник: MotoGP.com",
+      "created_at": "2026-12-16T00:13:46.280Z"
+    },
+    {
+      "title": "Дроны DGT штрафуют с воздуха: 39 аппаратов, 23 могут оформлять нарушения",
+      "url": "https://www.motor16.com/las-ultimas-noticias/drones-dgt-multas-galicia-vigilancia-aerea/",
+      "post_ru": "🛸 <b>Дроны DGT штрафуют с воздуха</b>\n\nУ дорожной службы 39 дронов на семи базах, из них 23 могут фиксировать нарушения для штрафа. Их активно используют на второстепенных дорогах, в частности в Галисии.\n\nПример: водителя в Оренсе сняли с телефоном в руке. Это 200 € и 6 баллов.\n\nИсточник: Motor16",
+      "created_at": "2026-12-14T04:59:05.435Z"
+    },
+    {
+      "title": "Ducati Panigale V4 R в честь Маркеса: 93 золотых мотоцикла",
+      "url": "https://www.motorpasionmoto.com/motogp/adios-a-marc-marquez-ducati-fabrica-93-panigale-v4-r-doradas-casi-250-cv-para-despedir-al-campeon-motogp",
+      "post_ru": "🏆 <b>Ducati выпустит 93 золотых Panigale V4 R в честь Маркеса</b>\n\nПрощальная реплика в цветах GP26: V4 998 см³ из супербайковой линейки, тираж по номеру Марка.\n\nКаждый владелец получит настоящий поршень от Desmosedici GP, сертификат, чехол, подкат и коврик в гараж.\n\nИсточник: Motorpasión Moto",
+      "created_at": "2026-12-16T14:48:09.031Z"
+    },
+    {
+      "title": "19 декабря мотоциклисты со всей Испании едут в Урду почтить жертв аварии поезда",
+      "url": "https://www.motociclismo.es/noticias/mundo-moto-se-une-por-urda-horarios-programa-homenaje-victimas-accidente_337900_102.html",
+      "post_ru": "🕯 <b>19 декабря байкеры едут в Урду</b>\n\nМотоклубы со всей Испании почтят память жертв железнодорожной аварии 28 октября в провинции Толедо.\n\n• 10:30-12:00 сбор и парковка\n• 13:00 цветы у эрмиты\n• 14:00 минута молчания с поднятыми шлемами и «рёв тишины»\n\nВремя ориентировочное.\n\nИсточник: Motociclismo",
+      "created_at": "2026-12-16T14:48:09.029Z"
+    },
     {
       "title": "Не пропустил скорую: 200 € и 4 балла",
       "url": "https://www.motor16.com/las-ultimas-noticias/multa-no-facilitar-paso-ambulancias/",
@@ -1240,24 +1612,6 @@
       "created_at": "2026-12-16T00:13:46.280Z"
     },
     {
-      "title": "Triumph Tiger 900 2027: 109 л. с. и новая электроника",
-      "url": "https://www.motorpasionmoto.com/trail/triumph-tiger-900-2027",
-      "post_ru": "🐅 <b>Triumph Tiger 900 2027: 109 л. с. и новая электроника</b>\n\nТот же рядный трёхцилиндровый 888 см³ с коленвалом T-Plane, но с новыми головкой, поршнями и выхлопом: 109 л. с. при 9 750 об/мин и 93 Н·м. Первые передачи сделали короче, бак теперь алюминиевый.\n\nМожет получить радар и электронную подвеску.\n\nИсточник: Motorpasión Moto, MCN",
-      "created_at": "2026-12-16T00:13:46.280Z"
-    },
-    {
-      "title": "MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне",
-      "url": "https://www.motogp.com/es/blog-articles/motogp-2027-schedule-race-dates-circuits-how-to-sync-calendar/1184232",
-      "post_ru": "📅 <b>MotoGP 2027: 22 этапа, Хересе и Каталония в мае и июне</b>\n\nСезон начнётся 7 марта в Таиланде (Бурирам) и закончится 26–28 ноября в Валенсии.\n\nГран-при Испании в Хересе: 7–9 мая (в ряде источников дата помечена как предварительная). Гран-при Каталонии: 11–13 июня.\n\nИсточник: MotoGP.com",
-      "created_at": "2026-12-16T00:13:46.280Z"
-    },
-    {
-      "title": "Ралли Дакар 2027: старт в Португалии, финиш в Марракеше",
-      "url": "https://www.diariomotor.com/competicion/noticia/rally-dakar-2027-portugal-marruecos/",
-      "post_ru": "🏜 <b>Ралли Дакар 2027: старт в Португалии, финиш в Марракеше</b>\n\nИз-за переноса из Саудовской Аравии ралли пройдёт с 9 по 23 января 2027. Старт в Лоле-Фару, дальше почти весь маршрут по Марокко.\n\nЗаводская Red Bull KTM: Лусиано Бенавидес, Дэниел Сандерс и Эдгар Канет. Из испанцев ещё стоит следить за Лоренсо Сантолино (Sherco).\n\nИсточник: Diariomotor, Red Bull",
-      "created_at": "2026-12-16T00:13:46.269Z"
-    },
-    {
       "title": "В Иране женщинам разрешат получать права на мотоцикл",
       "url": "https://soymotero.net/noticia/iran-permitira-que-las-mujeres-puedan-conducir-motos-pero-tendran-que-llevar-velo/",
       "post_ru": "🌍 <b>В Иране женщинам разрешат получать права на мотоцикл</b>\n\nВпервые за 47 лет женщины смогут официально оформить права на мотоцикл. Ездить придётся с соблюдением требования о хиджабе.\n\nИсточник: SoyMotero",
@@ -1274,66 +1628,6 @@
       "url": "https://www.motor16.com/las-ultimas-noticias/mv-agusta-crisis-inversores-estados-unidos/",
       "post_ru": "🇮🇹 <b>MV Agusta ищет инвесторов в США</b>\n\nМарка переживает очередную финансовую реструктуризацию и ведёт переговоры с американскими инвесторами. Китайским и индийским капиталом заниматься не хочет, сборка должна остаться в Варезе.\n\nИсточник: Motor16",
       "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "Moto Guzzi V85 TT Napapijri: подогрев ручек и сиденья с завода",
-      "url": "https://www.motor16.com/las-ultimas-noticias/moto-guzzi-v85-tt-napapijri-calefactados/",
-      "post_ru": "🔥 <b>Moto Guzzi V85 TT Napapijri: подогрев ручек и сиденья с завода</b>\n\nСпецверсия с расцветкой в духе экспедиций на Нордкап. Техника прежняя: V2 853 см³, 80 л. с., кардан.\n\nЦену и поставки в Испанию не объявили.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "«100 км чемпионов»: победили Аугусто Фернандес и Фариоли",
-      "url": "https://www.motociclismo.es/noticias/augusto-fernandez-repite-victoria-100km-dei-campioni-filippo-farioli_337702_102.html",
-      "post_ru": "🏆 <b>«100 км чемпионов»: победили Аугусто Фернандес и Фариоли</b>\n\nГонка на ранчо Валентино Росси. Дуэт стартовал двенадцатым и обошёл Марини и Ди Джаннантонио.\n\nИсточник: Motociclismo",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "Yamaha Ténéré 700 Rally для Africa Eco Race",
-      "url": "https://www.motor16.com/las-ultimas-noticias/yamaha-tenere-700-rally-gytr/",
-      "post_ru": "🏜 <b>Yamaha Ténéré 700 Rally для Africa Eco Race</b>\n\nБоевая версия: 82 л. с., бак 37,6 л, выхлоп Akrapovič и спортивная подвеска KYB.\n\nНа ней в гонку 2027 года поедут Боттури, Полен и Гальяс.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "Morbidelli T125 и T125X: доработки без подорожания",
-      "url": "https://www.motor16.com/las-ultimas-noticias/morbidelli-t125-t125x-trail-125-cc/",
-      "post_ru": "🌱 <b>Morbidelli T125 и T125X: доработки без подорожания</b>\n\nТрейлы на 125 см³ и 15 л. с. получили более точную сварку рамы, новые натяжители цепи и переложенную проводку.\n\nЦены прежние: 2 790 € и 2 990 €.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "REV’IT! обещает 12 часов тепла в перчатках",
-      "url": "https://www.motor16.com/las-ultimas-noticias/guantes-calefactables-moto-revit/",
-      "post_ru": "🧤 <b>REV’IT! обещает 12 часов тепла в перчатках</b>\n\nВторое поколение перчаток с подогревом: нагреватели стали ближе к руке, батарея 3 000 мАч, четыре уровня.\n\nМаксимум 12 часов 15 минут. Цена для Испании пока неизвестна.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "Indian 2027: 139 л. с. и экран 312 мм",
-      "url": "https://www.motor16.com/las-ultimas-noticias/indian-2027-mas-potencia-pantallas-tft/",
-      "post_ru": "🇺🇸 <b>Indian 2027: 139 л. с. и экран 312 мм</b>\n\nТуреры Challenger, Chieftain, Pursuit и Roadmaster получили мотор PowerPlus 112 High Output: +11 л. с., 180 Н·м. Новый сенсорный дисплей заметно больше прежнего.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "TVS купила половину команды Moto2",
-      "url": "https://www.motociclismo.es/deporte/tvs-entra-en-moto2-compra-50-reds-por-12-millones-euros_337691_102.html",
-      "post_ru": "🤝 <b>TVS купила половину команды Moto2</b>\n\nИндийская компания заплатила 1,2 млн € за 50% команды REDS. С 2027 года она называется TVS REDS Racing, за неё выступят Арон Канет и Барри Балтус.\n\nИсточник: Motociclismo",
-      "created_at": "2026-12-14T17:59:47.516Z"
-    },
-    {
-      "title": "QJ Motor SRT 900: скидка 1 000 € в конце года",
-      "url": "https://www.motor16.com/motos/qj-motor-srt-900-oferta/",
-      "post_ru": "💸 <b>QJ Motor SRT 900: скидка 1 000 € в конце года</b>\n\nSRT 900S теперь 7 299 €, SRT 900SX 7 699 €. В комплекте алюминиевые кофры, страховка на первый год и 6 лет гарантии.\n\n95 л. с., есть версия 35 кВт для A2 по той же цене.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.515Z"
-    },
-    {
-      "title": "Aprilia готовит маленькую Tuareg под A2",
-      "url": "https://www.motor16.com/las-ultimas-noticias/aprilia-tuareg-457-trail-a2/",
-      "post_ru": "🗻 <b>Aprilia готовит маленькую Tuareg под A2</b>\n\nГлава индийского подразделения Piaggio подтвердил разработку нового adventure. Ожидается мотор 457 см³ от RS 457.\n\nНазвания, цены и даты нет. Индийские издания прогнозируют дебют в 2028.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.515Z"
-    },
-    {
-      "title": "Airbag-жилет Honda теперь одного размера",
-      "url": "https://www.motor16.com/las-ultimas-noticias/chaleco-airbag-honda-talla-unica/",
-      "post_ru": "🦺 <b>Airbag-жилет Honda теперь одного размера</b>\n\nЖилет на технологии In&motion подгоняется регулировками под фигуру и количество слоёв одежды. Провод к мотоциклу не нужен.\n\nЕсть режимы для города и дорог, трека и бездорожья.\n\nИсточник: Motor16",
-      "created_at": "2026-12-14T17:59:47.515Z"
     }
   ]
 }
