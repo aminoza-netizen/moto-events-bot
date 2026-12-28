@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:00:00.301Z",
+  "generated_at": "2026-12-28T02:39:39.943Z",
   "events": [
     {
       "id": "e2374566e7",
@@ -254,6 +254,20 @@
       "full_ru": "🏍 <b>Jabalinera — слёт классических мотоциклов</b>\n\nДевятнадцатая Jabalinera собирает классические мотоциклы в Алседе (Кантабрия) с 22 по 24 января.\n\n📍 <b>Локация:</b> Hotel Balneario de Alceda, Corvera de Toranzo (Кантабрия)"
     },
     {
+      "id": "ddc41a42a7",
+      "title": "Quillos 2K27",
+      "date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "city": "Quéntar",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Quéntar, Гранада",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Зимний мотослёт в провинции Гранада.",
+      "full_ru": "🏍 <b>Quillos 2K27</b>\n\nЗимний мотослёт в провинции Гранада.\n\n📍 <b>Место:</b> Quéntar, Гранада\n\nИсточник: Motoclub Motrix"
+    },
+    {
       "id": "2113a44f7b",
       "title": "FIM SuperEnduro GP de España 2027 — Bizkaia Arena",
       "date": "2027-01-23",
@@ -280,6 +294,20 @@
       "image_url": null,
       "short_ru": "Зимний мото-слёт в Андухаре (Хаэн)",
       "full_ru": "🏍️ <b>Зимний слёт «El Lince» в Андухаре</b>\n\n29 января 2027 в городе Андухар (провинция Хаэн, Андалусия) пройдёт традиционная зимняя мотоконцентрация.\n\nЕсли планируете зимнюю поездку по Андалусии — можно включить в маршрут, обычно это место сбора байкеров со всего юга Испании.\n\n📍 <b>Локация:</b> Andújar, Jaén"
+    },
+    {
+      "id": "6339dd13c4",
+      "title": "VII Reunión motera invernal La Ardilla 2027",
+      "date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "city": "Cabra del Santo Cristo",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Cabra del Santo Cristo, Хаэн",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Зимняя встреча мотоциклистов в провинции Хаэн.",
+      "full_ru": "🏍 <b>VII Reunión motera invernal La Ardilla 2027</b>\n\nЗимняя встреча мотоциклистов в провинции Хаэн.\n\n📍 <b>Место:</b> Cabra del Santo Cristo, Хаэн\n\nИсточник: Motoclub Motrix"
     },
     {
       "id": "21d4a03b8b",
@@ -338,6 +366,34 @@
       "full_ru": "🏍 <b>XX Aniversario Cosmopolitans MG 2027</b>\n\nТрёхдневный зимний мотослёт в честь 20-летия клуба Cosmopolitans MG.\n\n📍 <b>Место:</b> Ла-Манга-дель-Мар-Менор, Мурсия\n\nИсточник: MotoRuta, Motoclub Motrix"
     },
     {
+      "id": "958e259087",
+      "title": "Bultacada 2027",
+      "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "city": "Ribamontán al Monte",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Ribamontán al Monte, Кантабрия",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Зимний мотослёт в Кантабрии.",
+      "full_ru": "🏍 <b>Bultacada 2027</b>\n\nЗимний мотослёт в Кантабрии.\n\n📍 <b>Место:</b> Ribamontán al Monte, Кантабрия\n\nИсточник: Motoclub Motrix"
+    },
+    {
+      "id": "317a743abe",
+      "title": "XII Fiesta Motera Enamorados 2027",
+      "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "city": "Loja",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Loja, Гранада",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Мотопраздник ко Дню влюблённых в Лохе.",
+      "full_ru": "🏍 <b>XII Fiesta Motera Enamorados 2027</b>\n\nМотопраздник ко Дню влюблённых в Лохе.\n\n📍 <b>Место:</b> Loja, Гранада\n\nИсточник: Motoclub Motrix"
+    },
+    {
       "id": "b43704e1ad",
       "title": "Tandas Bike Promotion Valencia — февраль 2027",
       "date": "2027-02-09",
@@ -364,6 +420,34 @@
       "image_url": null,
       "short_ru": "13–16 февраля 2027 в Картахене (Мурсия) пройдут трек-дни Bike Promotion на 2 или 4 дня. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. ",
       "full_ru": "🏍 <b>Tandas Bike Promotion Cartagena — февраль 2027</b>\n\n13–16 февраля 2027 в Картахене (Мурсия) пройдут трек-дни Bike Promotion на 2 или 4 дня. Трек-дни — это свободные заезды на закрытой трассе для обычных мотоциклистов, без гонки и хронометража. \n\n📍 <b>Локация:</b> Трасса в Картахене (Мурсия)"
+    },
+    {
+      "id": "706ac6dc2a",
+      "title": "XI Concentración invernal Mas-Gas 2027",
+      "date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "city": "Espiel",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Espiel, Кордова",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Зимний слёт мотоклуба Mas-Gas.",
+      "full_ru": "🏍 <b>XI Concentración invernal Mas-Gas 2027</b>\n\nЗимний слёт мотоклуба Mas-Gas.\n\n📍 <b>Место:</b> Espiel, Кордова\n\nИсточник: Motoclub Motrix"
+    },
+    {
+      "id": "70cc5241f8",
+      "title": "Motococido Lalín 2027",
+      "date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "city": "Lalín",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Lalín, Понтеведра",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Мотовстреча в Лалине, Галисия.",
+      "full_ru": "🏍 <b>Motococido Lalín 2027</b>\n\nМотовстреча в Лалине, Галисия.\n\n📍 <b>Место:</b> Lalín, Понтеведра\n\nИсточник: Motoclub Motrix"
     },
     {
       "id": "b299d0dec5",
@@ -406,6 +490,34 @@
       "image_url": null,
       "short_ru": "Салон классических автомобилей и мотоциклов в Мадриде.",
       "full_ru": "🏛 <b>ClassicMadrid 2027</b>\n\nСалон классических автомобилей и мотоциклов в Мадриде.\n\n📍 <b>Место:</b> Pabellón de Cristal, Casa de Campo, Мадрид\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "55cb0a715c",
+      "title": "XXXVI Concentración mototurística Ruta N-634",
+      "date": "2027-02-26",
+      "end_date": "2027-02-28",
+      "city": "Mondoñedo",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Mondoñedo, Луго",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Мототуристический слёт в Галисии.",
+      "full_ru": "🏍 <b>XXXVI Concentración mototurística Ruta N-634</b>\n\nМототуристический слёт в Галисии.\n\n📍 <b>Место:</b> Mondoñedo, Луго\n\nИсточник: Motoclub Motrix"
+    },
+    {
+      "id": "7249183d59",
+      "title": "XXXVII Jabalistreffen 2027",
+      "date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "city": "Anzánigo",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Anzánigo, Уэска",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "Зимний мотослёт в Пиренеях, провинция Уэска.",
+      "full_ru": "🏍 <b>XXXVII Jabalistreffen 2027</b>\n\nЗимний мотослёт в Пиренеях, провинция Уэска.\n\n📍 <b>Место:</b> Anzánigo, Уэска\n\nИсточник: Motoclub Motrix"
     },
     {
       "id": "305fa51566",
@@ -490,6 +602,20 @@
       "image_url": null,
       "short_ru": "Трёхдневный мотослёт ко Дню святого Валентина.",
       "full_ru": "🏍 <b>XXVIII Concentración motera San Valentín 2027 — Mojácar</b>\n\nТрёхдневный мотослёт ко Дню святого Валентина.\n\n📍 <b>Место:</b> Мохакар, Альмерия\n\nИсточник: Motoclub Motrix"
+    },
+    {
+      "id": "9f9646c6b4",
+      "title": "XXXV Concentración Fallas Benicarló 2027",
+      "date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "city": "Benicarló",
+      "region": "",
+      "zone": "Другие регионы",
+      "venue": "Benicarló, Кастельон",
+      "url": "https://www.motoclubmotrix.org/concentraciones",
+      "image_url": null,
+      "short_ru": "35-й мотослёт Fallas в Беникарло, 12–14 марта 2027. Программу и цену смотрите у организаторов.",
+      "full_ru": "🏍 <b>XXXV Concentración Fallas Benicarló 2027</b>\n\n35-й мотослёт Fallas в Беникарло, 12–14 марта 2027. Программу и цену смотрите у организаторов.\n\n📍 <b>Место:</b> Benicarló, Кастельон\n\nИсточник: Motoclub Motrix, MotoRuta"
     },
     {
       "id": "fdf70ae8b8",
@@ -954,6 +1080,20 @@
       "full_ru": "🏍 <b>Copa de España de MiniVelocidad — Villena 2027</b>\n\nГонки минимото 19–20 июня.\n\n📍 <b>Локация:</b> MIR Racing Villena Circuit, Аликанте\n\nИсточник: FMCV"
     },
     {
+      "id": "88e8606da4",
+      "title": "24H Moto Barcelona Catalunya 2027",
+      "date": "2027-07-03",
+      "end_date": "2027-07-04",
+      "city": "Montmeló",
+      "region": "",
+      "zone": "Каталония",
+      "venue": "Circuit de Barcelona-Catalunya, Монтмело",
+      "url": "https://fcm.cat/competicio/calendari-general/",
+      "image_url": null,
+      "short_ru": "Суточная мотогонка на Барселонском автодроме. В календаре федерации Каталонии стоит дата 3 июля 2027, цену билетов ещё не объявляли.",
+      "full_ru": "🏍 <b>24H Moto Barcelona Catalunya 2027</b>\n\nСуточная мотогонка на Барселонском автодроме. В календаре федерации Каталонии стоит дата 3 июля 2027, цену билетов ещё не объявляли.\n\n📍 <b>Место:</b> Circuit de Barcelona-Catalunya, Монтмело\n\nИсточник: FCM"
+    },
+    {
       "id": "3b13d6debd",
       "title": "ESBK - MotorLand Aragón 2027",
       "date": "2027-07-17",
@@ -966,6 +1106,20 @@
       "image_url": null,
       "short_ru": "Этап чемпионата Испании по супербайку.",
       "full_ru": "🏁 <b>ESBK - MotorLand Aragón 2027</b>\n\nЭтап чемпионата Испании по супербайку. Дата по предварительному календарю трассы.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "437bc7e186",
+      "title": "FIM MotoJunior — MotorLand Aragón 2027",
+      "date": "2027-09-04",
+      "end_date": "2027-09-05",
+      "city": "Alcañiz",
+      "region": "",
+      "zone": "Арагон",
+      "venue": "MotorLand Aragón, Альканьис",
+      "url": "https://www.eventomotor.com/evento/fim-motojunior-motorland-aragon-2027-09-04",
+      "image_url": null,
+      "short_ru": "Этап FIM MotoJunior на MotorLand Aragón, 4–5 сентября 2027.",
+      "full_ru": "🏍 <b>FIM MotoJunior — MotorLand Aragón 2027</b>\n\nЭтап FIM MotoJunior на MotorLand Aragón, 4–5 сентября 2027.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис\n\nИсточник: EventoMotor"
     },
     {
       "id": "742d28e10f",
@@ -994,6 +1148,20 @@
       "image_url": null,
       "short_ru": "MotoGP, Moto2 и Moto3 на MotorLand Aragón.",
       "full_ru": "🏁 <b>MotoGP - Гран-при Арагона 2027</b>\n\nMotoGP, Moto2 и Moto3 на MotorLand Aragón.\n\n📍 <b>Место:</b> MotorLand Aragón, Альканьис (Теруэль)\n\nИсточник: EventoMotor"
+    },
+    {
+      "id": "8a5840f376",
+      "title": "FIM MotoJunior — Comunitat Valenciana 2027",
+      "date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "city": "Cheste",
+      "region": "",
+      "zone": "Комунидад Валенсиана",
+      "venue": "Circuit Ricardo Tormo, Честе",
+      "url": "https://www.eventomotor.com/evento/fim-motojunior-comunitat-valenciana-2027-09-26",
+      "image_url": null,
+      "short_ru": "Этап юниорского чемпионата мира FIM MotoJunior в Честе, 26 сентября 2027.",
+      "full_ru": "🏍 <b>FIM MotoJunior — Comunitat Valenciana 2027</b>\n\nЭтап юниорского чемпионата мира FIM MotoJunior в Честе, 26 сентября 2027.\n\n📍 <b>Место:</b> Circuit Ricardo Tormo, Честе\n\nИсточник: EventoMotor"
     },
     {
       "id": "a990b9d58f",
@@ -1082,6 +1250,30 @@
   ],
   "news": [
     {
+      "title": "Guardia Civil получила 447 внедорожников, часть без маркировки",
+      "url": "https://www.motor16.com/las-ultimas-noticias/guardia-civil-rexton-447-todoterrenos/",
+      "post_ru": "🚔 <b>Guardia Civil получила 447 внедорожников, часть без маркировки</b>\n\nДорожная служба Guardia Civil пополняется машинами KGM Rexton: 428 из 447 достанутся именно ей.\n\n401 машина будет с обычной раскраской, 27 поедут без опознавательных знаков.\n\nИсточник: Motor16, El Periódico",
+      "created_at": "2026-12-28T02:37:24.942Z"
+    },
+    {
+      "title": "Пол Таррес поднялся на Ténéré 700 на 6 677 метров",
+      "url": "https://www.motor16.com/las-ultimas-noticias/yamaha-tenere-700-record-altitud/",
+      "post_ru": "🏔 <b>Пол Таррес поднялся на Ténéré 700 на 6 677 метров</b>\n\nИспанский пилот заехал на вулкан Охос-дель-Саладо на границе Чили и Аргентины и установил рекорд высоты для своего класса.\n\nМотоцикл: Yamaha Ténéré 700 World Raid с серийным двигателем 689 cc, боковыми баками и подвеской с увеличенным ходом.\n\nПеред подъёмом были недели акклиматизации.\n\nИсточник: Motor16, La Moto",
+      "created_at": "2026-12-28T02:37:24.942Z"
+    },
+    {
+      "title": "Диогу Морейра попался пьяным после аварии в Льейде",
+      "url": "https://www.motociclismo.es/noticias/diogo-moreira-pide-perdon-accidente-positivo-alcoholemia_338370_102.html",
+      "post_ru": "🚨 <b>Диогу Морейра попался пьяным после аварии в Льейде</b>\n\nПилот Honda в MotoGP и лучший новичок сезона 2026 вечером 24 декабря врезался в Льейде в несколько припаркованных машин. Пострадавших нет.\n\nТест показал от 0,25 до 0,40 мг/л. По данным Motociclismo, это штраф 500 € и до 4 баллов.\n\nМорейра публично извинился: «Никаких оправданий».\n\nИсточник: Motociclismo, Segre",
+      "created_at": "2026-12-28T02:37:24.942Z"
+    },
+    {
+      "title": "Rieju везёт на Дакар серийную Rally 307 за 4 649 €",
+      "url": "https://www.motor16.com/las-ultimas-noticias/rieju-rally-307-dakar-2027-3/",
+      "post_ru": "🏜 <b>Rieju везёт на Дакар серийную Rally 307 за 4 649 €</b>\n\nКаталонская Rieju из Фигераса отправляет на Дакар 2027 обычный трейл Rally 307, взятый наугад с конвейера.\n\nПодвеска, шасси и электроника остаются серийными. Поедет Аугуст Кастелья, инженер, который этот мотоцикл проектировал.\n\nЦена такой модели в Испании 4 649 €. Задача не бороться за победу, а показать надёжность.\n\nИсточник: Motor16",
+      "created_at": "2026-12-28T02:37:24.942Z"
+    },
+    {
       "title": "Глава Ducati: компании не нужны деньги Audi и Volkswagen",
       "url": "https://www.motor16.com/las-ultimas-noticias/ducati-rumores-venta-audi-volkswagen/",
       "post_ru": "🇮🇹 <b>Ducati отвечает на слухи о продаже</b>\n\nГендиректор Клаудио Доменикали заявил в подкасте Fuoricampo, что Ducati сама финансирует свои инвестиции и мало зависит от группы Volkswagen в развитии бизнеса.\n\nСлухи вернулись на фоне кризиса Volkswagen, который сокращает людей и продаёт активы. Компания, по словам Доменикали, остаётся в прибыли.\n\nИсточник: Motor16",
@@ -1134,6 +1326,18 @@
       "url": "https://www.motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html",
       "post_ru": "🏁 <b>Ману Гонсалес в MotoGP: Trackhouse закрыл состав на 2027</b>\n\nЧемпион мира Moto2 Мануэль Гонсалес из Мадрида получил место в Trackhouse на Aprilia. Он занимает вакансию Рауля Фернандеса, который перешёл в Ducati вместо ушедшего Марка Маркеса.\n\nС этим подписанием стартовая решётка MotoGP 2027 полностью укомплектована.\n\nИсточник: Motociclismo",
       "created_at": "2026-12-27T01:04:54.051Z"
+    },
+    {
+      "title": "Валенсия: с 1 января штрафов в зоне низких выбросов не будет",
+      "url": "https://iambiente.es/2026/12/03/zona-bajas-emisiones-valencia-2027/",
+      "post_ru": "🏙 <b>Валенсия: с 1 января штрафов в зоне низких выбросов не будет</b>\n\nПо старому календарю с 1 января 2027 мотоциклам и машинам без экологической наклейки из провинции Валенсия закрывали въезд в город. Этого не произойдёт.\n\nОрдонанс о зоне низких выбросов так и не прошёл окончательное голосование в мэрии. Камеры считают транспорт, но не штрафуют.\n\nВопрос не снят: чтобы ввести запреты, пленуму нужно принять ордонанс и назначить новые даты.\n\nИсточник: iAmbiente, 3 декабря",
+      "created_at": "2026-12-28T02:37:24.942Z"
+    },
+    {
+      "title": "125 cc с правами B: курс 7 часов, проект на ноябрь 2027",
+      "url": "https://www.motor16.com/las-ultimas-noticias/carne-b-motos-125-curso-obligatorio/",
+      "post_ru": "⚠️ <b>125 cc с правами B: курс 7 часов, проект на ноябрь 2027</b>\n\nИнтерьор готовит новый регламент водительских прав: чтобы ездить на 125 cc с категорией B, к трём годам стажа добавят курс не менее 7 часов.\n\nВ проекте 2 часа теории, 3 часа на площадке и 2 часа в обычном трафике. Ориентир по вступлению в силу: 26 ноября 2027 года.\n\nЭто ещё проект, в BOE его нет, сроки и детали могут измениться. Ранее министр Марласка говорил в Конгрессе, что тем, кто уже ездит на 125 cc, курс проходить не придётся.\n\nИсточник: El Economista, Motor16, Motorpasión Moto",
+      "created_at": "2026-12-28T02:37:24.936Z"
     },
     {
       "title": "DGT продлила сроки всех процедур после кибератаки",
@@ -1283,42 +1487,6 @@
       "title": "ITV «отрицательно»: ездить нельзя, штраф 500 €",
       "url": "https://www.motor16.com/las-ultimas-noticias/multa-itv-desfavorable-500-euros-dgt/",
       "post_ru": "🛑 <b>ITV «отрицательно»: ездить нельзя, штраф 500 €</b>\n\nПросроченный техосмотр стоит 200 €, а езда с отрицательным результатом инспекции 500 € (владельцу, без баллов).\n\nПосле отрицательного результата есть два месяца, чтобы вернуться на станцию.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Продление прав в 65 лет: раз в пять лет, а не в десять",
-      "url": "https://www.motor16.com/las-ultimas-noticias/carnet-conducir-2027-edad-maxima-renovacion/",
-      "post_ru": "🪪 <b>Продление прав в 65 лет: раз в пять лет, а не в десять</b>\n\nКто родился в 1962 году, в 2027 пройдёт этот порог. Правило касается и прав на мотоцикл (AM, A1, A2, A).\n\nМаксимального возраста в Испании нет. Сбор за продление 24,58 €, а езда с просроченными правами стоит 200 €.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Can-Am Ryker и права B: с машинными правами нельзя",
-      "url": "https://www.motor16.com/las-ultimas-noticias/can-am-ryker-carnet-b-triciclos/",
-      "post_ru": "🛺 <b>Can-Am Ryker и права B: с машинными правами нельзя</b>\n\nДля категории B в Испании разрешены трициклы до 15 кВт. Самый слабый Can-Am Ryker заявляет 50 л. с., это больше 36,8 кВт.\n\nНужны права на мотоцикл.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Maeving RM1S и RM2 2027: зарядка Type 2 и 160 км",
-      "url": "https://www.motor16.com/las-ultimas-noticias/maeving-rm1s-rm2-carga-type-2/",
-      "post_ru": "🔌 <b>Maeving RM1S и RM2 2027: зарядка Type 2 и 160 км</b>\n\nБатарея выросла до 6,66 кВт·ч, запас хода до 160 км. Разъём Type 2 в баке, зарядка 20–80% за час.\n\nЦены прежние: 8 995 € и 9 495 €. Заказы с начала 2027.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Royal Enfield довела наличие запчастей до 96–97%",
-      "url": "https://www.motor16.com/las-ultimas-noticias/royal-enfield-recambios-moto-postventa/",
-      "post_ru": "🔩 <b>Royal Enfield довела наличие запчастей до 96–97%</b>\n\nРаньше деталь в первом запросе находилась в 78–80% случаев. Склады дилеров при этом сократили на 28%, а мотоциклов, ожидающих ремонта, стало на 40% меньше.\n\nУ марки пять лет гарантии, но она бесполезна, если ждёшь деталь месяцами.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Comotor Delta 6: шестицилиндровый двухтактник на 164 л. с.",
-      "url": "https://www.motor16.com/las-ultimas-noticias/comotor-delta-6-seis-cilindros/",
-      "post_ru": "🔥 <b>Comotor Delta 6: шестицилиндровый двухтактник на 164 л. с.</b>\n\nБританец Лес Коу восемь лет собирал её из двух Suzuki RG500 Gamma. 750 см³, 164 л. с. на колесе, 160 кг с полным баком.\n\nЦена около 182 000 €, серия из 50 штук, сроков поставки нет.\n\nИсточник: Motor16",
-      "created_at": "2026-12-16T00:13:46.281Z"
-    },
-    {
-      "title": "Мотоцикл без сцепления: три разных подхода",
-      "url": "https://www.motor16.com/las-ultimas-noticias/moto-sin-embrague-kawasaki-honda-yamaha/",
-      "post_ru": "🛠 <b>Мотоцикл без сцепления: три разных подхода</b>\n\nKawasaki на KLE500 SE Smartride ставит механическое центробежное сцепление без электроники. Honda E-Clutch автоматизирует рычаг, но оставляет педаль и рычаг. Yamaha Y-AMT берёт на себя и переключение.\n\nСмысл один: не жать сцепление в пробке и на светофоре.\n\nИсточник: Motor16",
       "created_at": "2026-12-16T00:13:46.281Z"
     }
   ]
