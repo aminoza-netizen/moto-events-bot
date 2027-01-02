@@ -1,34 +1,6 @@
 {
-  "generated_at": "2027-01-01T08:00:00.490Z",
+  "generated_at": "2027-01-02T08:00:01.041Z",
   "events": [
-    {
-      "id": "e2374566e7",
-      "title": "Tandas Rehm Ricardo Tormo — конец года 2026",
-      "date": "2026-12-26",
-      "end_date": "2026-12-31",
-      "city": "Cheste",
-      "region": "Valencia",
-      "zone": "Комунидад Валенсиана",
-      "venue": "Circuit Ricardo Tormo",
-      "url": "https://www.circuitricardotormo.com/tandas-de-motos/",
-      "image_url": null,
-      "short_ru": "Трек-дни Rehm на Рикардо Тормо между Рождеством и Новым годом.",
-      "full_ru": "🏍 <b>Трек-дни Rehm: проводы года на трассе</b>\n\nСерия открытых заездов для мотоциклов от Rehm на трассе в Честе — с 26 по 31 декабря. Нужна предварительная запись.\n\n📍 <b>Локация:</b> Circuit Ricardo Tormo, Cheste (Валенсия)"
-    },
-    {
-      "id": "9acd7a26ab",
-      "title": "Rehm Race Days — Cartagena, конец 2026",
-      "date": "2026-12-27",
-      "end_date": "2026-12-31",
-      "city": "Cartagena",
-      "region": "",
-      "zone": "Мурсия",
-      "venue": "Circuito de Cartagena",
-      "url": "https://www.eventomotor.com/evento/rehm-race-days-cartagena-iv-2026-12-27",
-      "image_url": null,
-      "short_ru": "Трек-дни в Картахене 27–31 декабря",
-      "full_ru": "🏍 <b>Rehm Race Days — Cartagena, конец 2026</b>\n\nТренировочные заезды для мотоциклов с Rehm Race Days. Цены уточняйте у организатора.\n\n📍 <b>Локация:</b> Circuito de Cartagena\n\nИсточник: EventoMotor"
-    },
     {
       "id": "788697b4d4",
       "title": "PPO Track Days — Ricardo Tormo, январь 2027",
@@ -305,7 +277,7 @@
       "zone": "Другие регионы",
       "venue": "Rota, Кадис (площадка уточняется)",
       "url": "https://www.eventomotor.com/evento/42-concentracion-invernal-motos-villa-rota-2027-02-05",
-      "image_url": null,
+      "image_url": "https://www.eventomotor.com/images/disciplines/eventomotor-fallback-concentracion.webp",
       "short_ru": "Зимний слёт в Роте",
       "full_ru": "🏍 <b>42ª Concentración Invernal de Motos Villa de Rota 2027</b>\n\n42-й зимний мотослёт, 5–7 февраля. Программа ещё не объявлена.\n\n📍 <b>Локация:</b> Rota, Кадис (площадка уточняется)\n\nИсточник: EventoMotor"
     },
@@ -319,7 +291,7 @@
       "zone": "Другие регионы",
       "venue": "Ла-Манга-дель-Мар-Менор, Мурсия",
       "url": "https://motoruta.es/eventos-moteros/",
-      "image_url": null,
+      "image_url": "https://motoruta.es/images/og-motoruta-3.jpg",
       "short_ru": "Трёхдневный зимний мотослёт в честь 20-летия клуба Cosmopolitans MG.",
       "full_ru": "🏍 <b>XX Aniversario Cosmopolitans MG 2027</b>\n\nТрёхдневный зимний мотослёт в честь 20-летия клуба Cosmopolitans MG.\n\n📍 <b>Место:</b> Ла-Манга-дель-Мар-Менор, Мурсия\n\nИсточник: MotoRuta, Motoclub Motrix"
     },
